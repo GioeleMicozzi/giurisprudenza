@@ -1,5 +1,5 @@
 {
- "aggiornato": "27/11/2026 13:25",
+ "aggiornato": "27/11/2026 20:10",
  "routine": "turno occupato",
  "esami": [
   {
@@ -24,6 +24,21 @@
   }
  ],
  "da_guardare": [
+  {
+   "classe": "err",
+   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
+   "sotto": "Nessun giro da 7 ore"
+  },
+  {
+   "classe": "err",
+   "titolo": "PDF dei cumulativi",
+   "sotto": "Nessun giro da 7 ore"
+  },
+  {
+   "classe": "err",
+   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
+   "sotto": "Nessun giro da 7 ore"
+  },
   {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 5 norme da guardare",
