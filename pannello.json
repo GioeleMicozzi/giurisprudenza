@@ -1,5 +1,5 @@
 {
- "aggiornato": "27/11/2026 20:10",
+ "aggiornato": "28/11/2026 20:04",
  "routine": "turno occupato",
  "esami": [
   {
@@ -27,17 +27,22 @@
   {
    "classe": "err",
    "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 7 ore"
+   "sotto": "Nessun giro da 31 ore"
   },
   {
    "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 7 ore"
+   "sotto": "Nessun giro da 31 ore"
+  },
+  {
+   "classe": "err",
+   "titolo": "Accesso a NotebookLM",
+   "sotto": "Ultimo giro finito con errore (codice 2)"
   },
   {
    "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 7 ore"
+   "sotto": "Nessun giro da 31 ore"
   },
   {
    "classe": "warn",
@@ -198,11 +203,11 @@
     },
     {
      "data": "2026-11-27",
-     "lezione": "prevista",
-     "revisione": true
+     "lezione": null,
+     "revisione": false
     }
    ],
-   "revisione": "oggi, se c'è lezione"
+   "revisione": "venerdì 4 dic, se c'è lezione"
   },
   {
    "nome": "Sistemi giuridici comparati",
@@ -240,11 +245,11 @@
     },
     {
      "data": "2026-11-27",
-     "lezione": "prevista",
-     "revisione": true
+     "lezione": null,
+     "revisione": false
     }
    ],
-   "revisione": "oggi, se c'è lezione"
+   "revisione": "venerdì 4 dic, se c'è lezione"
   },
   {
    "nome": "Diritto commerciale",
@@ -282,11 +287,11 @@
     },
     {
      "data": "2026-11-27",
-     "lezione": "prevista",
-     "revisione": true
+     "lezione": null,
+     "revisione": false
     }
    ],
-   "revisione": "oggi, se c'è lezione"
+   "revisione": "venerdì 4 dic, se c'è lezione"
   }
  ]
 }
