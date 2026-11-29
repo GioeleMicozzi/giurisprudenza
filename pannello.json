@@ -1,5 +1,5 @@
 {
- "aggiornato": "29/11/2026 09:28",
+ "aggiornato": "29/11/2026 09:48",
  "routine": "lavora",
  "esami": [
   {
@@ -24,6 +24,11 @@
   }
  ],
  "da_guardare": [
+  {
+   "classe": "err",
+   "titolo": "Accesso a NotebookLM",
+   "sotto": "Ultimo giro finito con errore (codice 2)"
+  },
   {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 5 norme da guardare",
