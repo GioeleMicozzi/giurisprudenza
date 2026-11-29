@@ -1,5 +1,5 @@
 {
- "aggiornato": "29/11/2026 17:05",
+ "aggiornato": "29/11/2026 17:15",
  "routine": "lavora",
  "esami": [
   {
@@ -46,11 +46,6 @@
   },
   {
    "classe": "warn",
-   "titolo": "Sistemi giuridici comparati: lezione del 26 nov",
-   "sotto": "aspetta i materiali su Moodle"
-  },
-  {
-   "classe": "warn",
    "titolo": "Sistemi giuridici comparati: 6 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
   },
@@ -62,6 +57,11 @@
   {
    "classe": "info",
    "titolo": "Diritto del lavoro: lezione del 26 nov",
+   "sotto": "in lavorazione · mancano 4 passi"
+  },
+  {
+   "classe": "info",
+   "titolo": "Sistemi giuridici comparati: lezione del 26 nov",
    "sotto": "in lavorazione · mancano 4 passi"
   },
   {
@@ -184,7 +184,7 @@
     3,
     3
    ],
-   "quiz": 148,
+   "quiz": 160,
    "giorni": [
     {
      "data": "2026-11-23",
@@ -219,7 +219,7 @@
    "completate": 18,
    "ultima": "2026-11-25",
    "da_lavorare": 2,
-   "moodle": 1,
+   "moodle": 0,
    "esame": "2026-12-14",
    "pdf_pagine": 49,
    "norme": [
