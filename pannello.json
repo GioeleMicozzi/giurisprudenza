@@ -1,6 +1,6 @@
 {
- "aggiornato": "29/11/2026 09:08",
- "routine": "turno occupato",
+ "aggiornato": "29/11/2026 09:18",
+ "routine": "lavora",
  "esami": [
   {
    "data": "2026-12-14",
@@ -27,21 +27,6 @@
   {
    "classe": "err",
    "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 44 ore"
-  },
-  {
-   "classe": "err",
-   "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 44 ore"
-  },
-  {
-   "classe": "err",
-   "titolo": "Accesso a NotebookLM",
-   "sotto": "Ultimo giro finito con errore (codice 2)"
-  },
-  {
-   "classe": "err",
-   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
    "sotto": "Nessun giro da 44 ore"
   },
   {
@@ -72,7 +57,7 @@
   {
    "classe": "info",
    "titolo": "Fondamenti dell'argomentazione normativa: lezione del 27 nov",
-   "sotto": "in lavorazione · mancano 4 passi"
+   "sotto": "in lavorazione · mancano 2 passi"
   },
   {
    "classe": "info",
