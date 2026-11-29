@@ -1,5 +1,5 @@
 {
- "aggiornato": "29/11/2026 17:35",
+ "aggiornato": "29/11/2026 17:45",
  "routine": "lavora",
  "esami": [
   {
@@ -27,7 +27,7 @@
   {
    "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 7 ore"
+   "sotto": "Nessun giro da 8 ore"
   },
   {
    "classe": "warn",
@@ -172,7 +172,7 @@
    "pdf_pagine": 45,
    "norme": [
     3,
-    9
+    10
    ],
    "quiz": 162,
    "giorni": [
