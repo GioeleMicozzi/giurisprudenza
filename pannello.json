@@ -1,5 +1,5 @@
 {
- "aggiornato": "29/11/2026 17:25",
+ "aggiornato": "29/11/2026 17:35",
  "routine": "lavora",
  "esami": [
   {
@@ -24,11 +24,6 @@
   }
  ],
  "da_guardare": [
-  {
-   "classe": "err",
-   "titolo": "Accesso a NotebookLM",
-   "sotto": "Ultimo giro finito con errore (codice 2)"
-  },
   {
    "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
@@ -62,7 +57,7 @@
   {
    "classe": "info",
    "titolo": "Sistemi giuridici comparati: lezione del 27 nov",
-   "sotto": "da fare · mancano 5 passi"
+   "sotto": "in lavorazione · mancano 2 passi"
   },
   {
    "classe": "info",
@@ -174,12 +169,12 @@
    "da_lavorare": 0,
    "moodle": 0,
    "esame": "2027-01-20",
-   "pdf_pagine": 39,
+   "pdf_pagine": 45,
    "norme": [
     3,
-    3
+    9
    ],
-   "quiz": 160,
+   "quiz": 162,
    "giorni": [
     {
      "data": "2026-11-23",
