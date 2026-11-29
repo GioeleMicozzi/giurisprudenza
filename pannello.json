@@ -1,5 +1,5 @@
 {
- "aggiornato": "29/11/2026 08:58",
+ "aggiornato": "29/11/2026 09:08",
  "routine": "turno occupato",
  "esami": [
   {
@@ -68,6 +68,21 @@
    "classe": "info",
    "titolo": "Diritto del lavoro: lezione del 26 nov",
    "sotto": "in lavorazione · mancano 4 passi"
+  },
+  {
+   "classe": "info",
+   "titolo": "Fondamenti dell'argomentazione normativa: lezione del 27 nov",
+   "sotto": "in lavorazione · mancano 4 passi"
+  },
+  {
+   "classe": "info",
+   "titolo": "Sistemi giuridici comparati: lezione del 27 nov",
+   "sotto": "da fare · mancano 5 passi"
+  },
+  {
+   "classe": "info",
+   "titolo": "Diritto commerciale: lezione del 27 nov",
+   "sotto": "da fare · mancano 5 passi"
   },
   {
    "classe": "info",
@@ -171,7 +186,7 @@
    "nome": "Fondamenti dell'argomentazione normativa",
    "completate": 17,
    "ultima": "2026-11-20",
-   "da_lavorare": 0,
+   "da_lavorare": 1,
    "moodle": 0,
    "esame": "2027-01-20",
    "pdf_pagine": 38,
@@ -203,17 +218,17 @@
     },
     {
      "data": "2026-11-27",
-     "lezione": null,
-     "revisione": false
+     "lezione": "in corso",
+     "revisione": true
     }
    ],
-   "revisione": "venerdì 4 dic, se c'è lezione"
+   "revisione": "venerdì 27 nov, la lezione è ancora da lavorare"
   },
   {
    "nome": "Sistemi giuridici comparati",
    "completate": 18,
    "ultima": "2026-11-25",
-   "da_lavorare": 1,
+   "da_lavorare": 2,
    "moodle": 1,
    "esame": "2026-12-14",
    "pdf_pagine": 49,
@@ -245,17 +260,17 @@
     },
     {
      "data": "2026-11-27",
-     "lezione": null,
-     "revisione": false
+     "lezione": "in corso",
+     "revisione": true
     }
    ],
-   "revisione": "venerdì 4 dic, se c'è lezione"
+   "revisione": "venerdì 27 nov, la lezione è ancora da lavorare"
   },
   {
    "nome": "Diritto commerciale",
    "completate": 3,
    "ultima": "2026-11-20",
-   "da_lavorare": 0,
+   "da_lavorare": 1,
    "moodle": 0,
    "esame": "2027-01-18",
    "pdf_pagine": 34,
@@ -287,11 +302,11 @@
     },
     {
      "data": "2026-11-27",
-     "lezione": null,
-     "revisione": false
+     "lezione": "in corso",
+     "revisione": true
     }
    ],
-   "revisione": "venerdì 4 dic, se c'è lezione"
+   "revisione": "venerdì 27 nov, la lezione è ancora da lavorare"
   }
  ]
 }
