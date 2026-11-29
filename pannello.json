@@ -1,5 +1,5 @@
 {
- "aggiornato": "29/11/2026 09:18",
+ "aggiornato": "29/11/2026 09:28",
  "routine": "lavora",
  "esami": [
   {
@@ -25,11 +25,6 @@
  ],
  "da_guardare": [
   {
-   "classe": "err",
-   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 44 ore"
-  },
-  {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 5 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
@@ -53,11 +48,6 @@
    "classe": "info",
    "titolo": "Diritto del lavoro: lezione del 26 nov",
    "sotto": "in lavorazione · mancano 4 passi"
-  },
-  {
-   "classe": "info",
-   "titolo": "Fondamenti dell'argomentazione normativa: lezione del 27 nov",
-   "sotto": "in lavorazione · mancano 2 passi"
   },
   {
    "classe": "info",
@@ -169,15 +159,15 @@
   },
   {
    "nome": "Fondamenti dell'argomentazione normativa",
-   "completate": 17,
-   "ultima": "2026-11-20",
-   "da_lavorare": 1,
+   "completate": 18,
+   "ultima": "2026-11-27",
+   "da_lavorare": 0,
    "moodle": 0,
    "esame": "2027-01-20",
-   "pdf_pagine": 38,
+   "pdf_pagine": 39,
    "norme": [
-    1,
-    1
+    3,
+    3
    ],
    "quiz": 148,
    "giorni": [
@@ -203,11 +193,11 @@
     },
     {
      "data": "2026-11-27",
-     "lezione": "in corso",
+     "lezione": "fatta",
      "revisione": true
     }
    ],
-   "revisione": "venerdì 27 nov, la lezione è ancora da lavorare"
+   "revisione": "fatta (venerdì 27 nov)"
   },
   {
    "nome": "Sistemi giuridici comparati",
