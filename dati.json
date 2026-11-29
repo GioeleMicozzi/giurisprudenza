@@ -1,5 +1,5 @@
 {
- "aggiornato": "29/11/2026 09:17",
+ "aggiornato": "29/11/2026 09:22",
  "tipi": [
   {
    "tipo": "trascrizione",
@@ -570,6 +570,12 @@
    "link": "https://t.me/c/4330041943/18",
    "file": [
     {
+     "tipo": "cumulativo",
+     "titolo": "Riassunto completo, aggiornato con il 27/11",
+     "data": "2026-11-29",
+     "link": "https://t.me/c/4330041943/18/260"
+    },
+    {
      "tipo": "slide",
      "titolo": "Slide NotebookLM complete",
      "data": "2026-11-27",
@@ -592,12 +598,6 @@
      "titolo": "27/11 · Seminario di Maria Borrello - consenso e stereotipi di genere",
      "data": "2026-11-27",
      "link": "https://t.me/c/4330041943/18/324"
-    },
-    {
-     "tipo": "cumulativo",
-     "titolo": "Riassunto completo, aggiornato con il 20/11",
-     "data": "2026-11-22",
-     "link": "https://t.me/c/4330041943/18/260"
     },
     {
      "tipo": "trascrizione",
