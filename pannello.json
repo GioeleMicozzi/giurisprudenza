@@ -1,5 +1,5 @@
 {
- "aggiornato": "29/11/2026 17:15",
+ "aggiornato": "29/11/2026 17:25",
  "routine": "lavora",
  "esami": [
   {
@@ -24,11 +24,6 @@
   }
  ],
  "da_guardare": [
-  {
-   "classe": "err",
-   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 8 ore"
-  },
   {
    "classe": "err",
    "titolo": "Accesso a NotebookLM",
@@ -62,7 +57,7 @@
   {
    "classe": "info",
    "titolo": "Sistemi giuridici comparati: lezione del 26 nov",
-   "sotto": "in lavorazione · mancano 4 passi"
+   "sotto": "in lavorazione · mancano 2 passi"
   },
   {
    "classe": "info",
@@ -81,7 +76,7 @@
   },
   {
    "classe": "info",
-   "titolo": "Fondamenti dell'argomentazione normativa: 7 slide arrivate",
+   "titolo": "Fondamenti dell'argomentazione normativa: 8 slide arrivate",
    "sotto": "le controlla la routine"
   },
   {
