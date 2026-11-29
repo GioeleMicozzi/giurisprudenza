@@ -1,5 +1,5 @@
 {
- "aggiornato": "29/11/2026 17:55",
+ "aggiornato": "29/11/2026 18:05",
  "routine": "lavora",
  "esami": [
   {
@@ -25,11 +25,6 @@
  ],
  "da_guardare": [
   {
-   "classe": "err",
-   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 8 ore"
-  },
-  {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 5 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
@@ -48,21 +43,6 @@
    "classe": "info",
    "titolo": "Diritto del lavoro: lezione del 26 nov",
    "sotto": "in lavorazione · mancano 4 passi"
-  },
-  {
-   "classe": "info",
-   "titolo": "Sistemi giuridici comparati: lezione del 26 nov",
-   "sotto": "in lavorazione · mancano 2 passi"
-  },
-  {
-   "classe": "info",
-   "titolo": "Sistemi giuridici comparati: lezione del 27 nov",
-   "sotto": "in lavorazione · mancano 2 passi"
-  },
-  {
-   "classe": "info",
-   "titolo": "Diritto commerciale: lezione del 27 nov",
-   "sotto": "in lavorazione · mancano 1 passi"
   },
   {
    "classe": "info",
@@ -206,15 +186,15 @@
   },
   {
    "nome": "Sistemi giuridici comparati",
-   "completate": 18,
-   "ultima": "2026-11-25",
-   "da_lavorare": 2,
+   "completate": 20,
+   "ultima": "2026-11-27",
+   "da_lavorare": 0,
    "moodle": 0,
    "esame": "2026-12-14",
-   "pdf_pagine": 49,
+   "pdf_pagine": 52,
    "norme": [
     29,
-    37
+    38
    ],
    "quiz": 13,
    "giorni": [
@@ -235,25 +215,25 @@
     },
     {
      "data": "2026-11-26",
-     "lezione": "in corso",
+     "lezione": "fatta",
      "revisione": false
     },
     {
      "data": "2026-11-27",
-     "lezione": "in corso",
+     "lezione": "fatta",
      "revisione": true
     }
    ],
-   "revisione": "venerdì 27 nov, la lezione è ancora da lavorare"
+   "revisione": "fatta (venerdì 27 nov)"
   },
   {
    "nome": "Diritto commerciale",
-   "completate": 3,
-   "ultima": "2026-11-20",
-   "da_lavorare": 1,
+   "completate": 4,
+   "ultima": "2026-11-27",
+   "da_lavorare": 0,
    "moodle": 0,
    "esame": "2027-01-18",
-   "pdf_pagine": 34,
+   "pdf_pagine": 37,
    "norme": [
     187,
     280
@@ -282,11 +262,11 @@
     },
     {
      "data": "2026-11-27",
-     "lezione": "in corso",
+     "lezione": "fatta",
      "revisione": true
     }
    ],
-   "revisione": "venerdì 27 nov, la lezione è ancora da lavorare"
+   "revisione": "fatta (venerdì 27 nov)"
   }
  ]
 }
