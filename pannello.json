@@ -1,5 +1,5 @@
 {
- "aggiornato": "30/11/2026 09:33",
+ "aggiornato": "30/11/2026 09:43",
  "routine": "turno occupato",
  "esami": [
   {
@@ -24,11 +24,6 @@
   }
  ],
  "da_guardare": [
-  {
-   "classe": "err",
-   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 3 ore"
-  },
   {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 7 norme da guardare",
