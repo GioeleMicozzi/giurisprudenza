@@ -1,5 +1,5 @@
 {
- "aggiornato": "30/11/2026 19:43",
+ "aggiornato": "30/11/2026 20:03",
  "routine": "lavora",
  "esami": [
   {
@@ -33,6 +33,11 @@
    "classe": "err",
    "titolo": "PDF dei cumulativi",
    "sotto": "Nessun giro da 8 ore"
+  },
+  {
+   "classe": "err",
+   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
+   "sotto": "Nessun giro da 3 ore"
   },
   {
    "classe": "warn",
