@@ -1,6 +1,6 @@
 {
- "aggiornato": "30/11/2026 22:34",
- "routine": "turno occupato",
+ "aggiornato": "30/11/2026 22:44",
+ "routine": "lavora",
  "esami": [
   {
    "data": "2026-12-14",
@@ -42,7 +42,7 @@
   {
    "classe": "info",
    "titolo": "Diritto del lavoro: lezione del 30 nov",
-   "sotto": "in lavorazione · mancano 4 passi"
+   "sotto": "in lavorazione · mancano 2 passi"
   },
   {
    "classe": "info",
@@ -115,7 +115,7 @@
    "pdf_pagine": 45,
    "norme": [
     79,
-    125
+    128
    ],
    "quiz": null,
    "giorni": [
