@@ -1,5 +1,5 @@
 {
- "aggiornato": "30/11/2026 09:43",
+ "aggiornato": "30/11/2026 10:36",
  "routine": "turno occupato",
  "esami": [
   {
@@ -26,7 +26,7 @@
  "da_guardare": [
   {
    "classe": "warn",
-   "titolo": "Diritto del lavoro: 7 norme da guardare",
+   "titolo": "Diritto del lavoro: 4 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
   },
   {
@@ -46,7 +46,7 @@
   },
   {
    "classe": "info",
-   "titolo": "Fondamenti dell'argomentazione normativa: 8 slide arrivate",
+   "titolo": "Fondamenti dell'argomentazione normativa: 11 slide arrivate",
    "sotto": "le controlla la routine"
   },
   {
@@ -104,7 +104,7 @@
    "esame": "2026-12-15",
    "pdf_pagine": 47,
    "norme": [
-    77,
+    82,
     125
    ],
    "quiz": null,
