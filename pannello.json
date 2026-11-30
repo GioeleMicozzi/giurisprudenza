@@ -1,5 +1,5 @@
 {
- "aggiornato": "30/11/2026 10:36",
+ "aggiornato": "30/11/2026 13:00",
  "routine": "turno occupato",
  "esami": [
   {
@@ -38,6 +38,11 @@
    "classe": "warn",
    "titolo": "Diritto commerciale: 33 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
+  },
+  {
+   "classe": "info",
+   "titolo": "Diritto del lavoro: lezione del 30 nov",
+   "sotto": "da fare · mancano 5 passi"
   },
   {
    "classe": "info",
@@ -99,10 +104,10 @@
    "nome": "Diritto del lavoro",
    "completate": 36,
    "ultima": "2026-11-26",
-   "da_lavorare": 0,
+   "da_lavorare": 1,
    "moodle": 0,
    "esame": "2026-12-15",
-   "pdf_pagine": 47,
+   "pdf_pagine": 45,
    "norme": [
     82,
     125
@@ -111,7 +116,7 @@
    "giorni": [
     {
      "data": "2026-11-30",
-     "lezione": "prevista",
+     "lezione": "in corso",
      "revisione": false
     },
     {
