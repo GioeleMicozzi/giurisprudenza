@@ -1,5 +1,5 @@
 {
- "aggiornato": "30/11/2026 00:01",
+ "aggiornato": "30/11/2026 06:21",
  "routine": "lavora",
  "esami": [
   {
@@ -26,18 +26,13 @@
  "da_guardare": [
   {
    "classe": "err",
-   "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 6 ore"
+   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
+   "sotto": "Nessun giro da 7 ore"
   },
   {
    "classe": "err",
    "titolo": "Accesso a NotebookLM",
    "sotto": "Ultimo giro finito con errore (codice 2)"
-  },
-  {
-   "classe": "err",
-   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 6 ore"
   },
   {
    "classe": "warn",
