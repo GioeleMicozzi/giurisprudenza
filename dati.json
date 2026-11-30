@@ -1,5 +1,5 @@
 {
- "aggiornato": "30/11/2026 10:32",
+ "aggiornato": "30/11/2026 10:33",
  "tipi": [
   {
    "tipo": "trascrizione",
@@ -606,16 +606,16 @@
    "link": "https://t.me/c/4330041943/18",
    "file": [
     {
+     "tipo": "slide",
+     "titolo": "Slide NotebookLM complete",
+     "data": "2026-11-30",
+     "link": "https://t.me/c/4330041943/18/181"
+    },
+    {
      "tipo": "cumulativo",
      "titolo": "Riassunto per il parziale",
      "data": "2026-11-30",
      "link": "https://t.me/c/4330041943/18/348"
-    },
-    {
-     "tipo": "slide",
-     "titolo": "Slide NotebookLM complete",
-     "data": "2026-11-29",
-     "link": "https://t.me/c/4330041943/18/181"
     },
     {
      "tipo": "cumulativo",
