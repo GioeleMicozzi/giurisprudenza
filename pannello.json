@@ -1,6 +1,6 @@
 {
- "aggiornato": "30/11/2026 18:59",
- "routine": "turno occupato",
+ "aggiornato": "30/11/2026 19:33",
+ "routine": "lavora",
  "esami": [
   {
    "data": "2026-12-14",
@@ -26,8 +26,13 @@
  "da_guardare": [
   {
    "classe": "err",
-   "titolo": "PDF dei cumulativi",
+   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
    "sotto": "Nessun giro da 7 ore"
+  },
+  {
+   "classe": "err",
+   "titolo": "PDF dei cumulativi",
+   "sotto": "Nessun giro da 8 ore"
   },
   {
    "classe": "err",
@@ -161,7 +166,7 @@
    "esame": "2027-01-20",
    "pdf_pagine": 45,
    "norme": [
-    3,
+    6,
     10
    ],
    "quiz": 162,
