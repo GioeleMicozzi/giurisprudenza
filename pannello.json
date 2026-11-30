@@ -1,5 +1,5 @@
 {
- "aggiornato": "30/11/2026 20:23",
+ "aggiornato": "30/11/2026 20:33",
  "routine": "lavora",
  "esami": [
   {
@@ -25,16 +25,6 @@
  ],
  "da_guardare": [
   {
-   "classe": "err",
-   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 7 ore"
-  },
-  {
-   "classe": "err",
-   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 3 ore"
-  },
-  {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 7 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
@@ -56,17 +46,22 @@
   },
   {
    "classe": "info",
-   "titolo": "Diritto del lavoro: slide «L'estinzione del rapporto di lavoro»",
+   "titolo": "Diritto del lavoro: 3 slide arrivate",
    "sotto": "le controlla la routine"
   },
   {
    "classe": "info",
-   "titolo": "Fondamenti dell'argomentazione normativa: 11 slide arrivate",
+   "titolo": "Fondamenti dell'argomentazione normativa: 15 slide arrivate",
    "sotto": "le controlla la routine"
   },
   {
    "classe": "info",
    "titolo": "Sistemi giuridici comparati: 4 slide arrivate",
+   "sotto": "le controlla la routine"
+  },
+  {
+   "classe": "info",
+   "titolo": "Diritto commerciale: 2 slide arrivate",
    "sotto": "le controlla la routine"
   }
  ],
