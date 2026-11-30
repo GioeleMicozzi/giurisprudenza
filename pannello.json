@@ -1,5 +1,5 @@
 {
- "aggiornato": "30/11/2026 09:23",
+ "aggiornato": "30/11/2026 09:33",
  "routine": "turno occupato",
  "esami": [
   {
@@ -24,11 +24,6 @@
   }
  ],
  "da_guardare": [
-  {
-   "classe": "err",
-   "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 5 ore"
-  },
   {
    "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
