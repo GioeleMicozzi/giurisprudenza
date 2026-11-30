@@ -1,6 +1,6 @@
 {
- "aggiornato": "30/11/2026 08:52",
- "routine": "lavora",
+ "aggiornato": "30/11/2026 09:02",
+ "routine": "turno occupato",
  "esami": [
   {
    "data": "2026-12-14",
@@ -52,7 +52,7 @@
   {
    "classe": "info",
    "titolo": "Diritto del lavoro: lezione del 26 nov",
-   "sotto": "in lavorazione · mancano 2 passi"
+   "sotto": "in lavorazione"
   },
   {
    "classe": "info",
@@ -117,7 +117,7 @@
    "da_lavorare": 1,
    "moodle": 0,
    "esame": "2026-12-15",
-   "pdf_pagine": 54,
+   "pdf_pagine": 58,
    "norme": [
     90,
     174
