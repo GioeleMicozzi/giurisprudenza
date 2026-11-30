@@ -1,5 +1,5 @@
 {
- "aggiornato": "30/11/2026 22:14",
+ "aggiornato": "30/11/2026 22:34",
  "routine": "turno occupato",
  "esami": [
   {
@@ -24,11 +24,6 @@
   }
  ],
  "da_guardare": [
-  {
-   "classe": "err",
-   "titolo": "Accesso a NotebookLM",
-   "sotto": "Ultimo giro finito con errore (codice 2)"
-  },
   {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 7 norme da guardare",
