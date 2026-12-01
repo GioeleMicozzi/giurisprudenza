@@ -1,5 +1,5 @@
 {
- "aggiornato": "01/12/2026 21:15",
+ "aggiornato": "01/12/2026 21:25",
  "routine": "lavora",
  "esami": [
   {
@@ -36,6 +36,11 @@
   },
   {
    "classe": "err",
+   "titolo": "Accesso a NotebookLM",
+   "sotto": "Ultimo giro finito con errore (codice 2)"
+  },
+  {
+   "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
    "sotto": "Nessun giro da 10 ore"
   },
@@ -57,7 +62,7 @@
   {
    "classe": "info",
    "titolo": "Diritto del lavoro: lezione del 1 dic",
-   "sotto": "da fare · mancano 5 passi"
+   "sotto": "in lavorazione · mancano 4 passi"
   },
   {
    "classe": "info",
@@ -66,12 +71,12 @@
   },
   {
    "classe": "info",
-   "titolo": "Fondamenti dell'argomentazione normativa: 5 slide arrivate",
+   "titolo": "Fondamenti dell'argomentazione normativa: 4 slide arrivate",
    "sotto": "le controlla la routine"
   },
   {
    "classe": "info",
-   "titolo": "Sistemi giuridici comparati: 4 slide arrivate",
+   "titolo": "Sistemi giuridici comparati: 2 slide arrivate",
    "sotto": "le controlla la routine"
   }
  ],
