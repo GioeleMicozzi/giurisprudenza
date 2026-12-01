@@ -1,5 +1,5 @@
 {
- "aggiornato": "01/12/2026 09:24",
+ "aggiornato": "01/12/2026 09:34",
  "routine": "lavora",
  "esami": [
   {
@@ -27,7 +27,7 @@
   {
    "classe": "err",
    "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 10 ore"
+   "sotto": "Nessun giro da 11 ore"
   },
   {
    "classe": "warn",
@@ -51,17 +51,12 @@
   },
   {
    "classe": "info",
-   "titolo": "Fondamenti dell'argomentazione normativa: 6 slide arrivate",
+   "titolo": "Fondamenti dell'argomentazione normativa: 4 slide arrivate",
    "sotto": "le controlla la routine"
   },
   {
    "classe": "info",
    "titolo": "Sistemi giuridici comparati: 2 slide arrivate",
-   "sotto": "le controlla la routine"
-  },
-  {
-   "classe": "info",
-   "titolo": "Diritto commerciale: 2 slide arrivate",
    "sotto": "le controlla la routine"
   }
  ],
