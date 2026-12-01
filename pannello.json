@@ -1,5 +1,5 @@
 {
- "aggiornato": "01/12/2026 11:12",
+ "aggiornato": "01/12/2026 21:15",
  "routine": "lavora",
  "esami": [
   {
@@ -25,6 +25,21 @@
  ],
  "da_guardare": [
   {
+   "classe": "err",
+   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
+   "sotto": "Nessun giro da 10 ore"
+  },
+  {
+   "classe": "err",
+   "titolo": "PDF dei cumulativi",
+   "sotto": "Nessun giro da 10 ore"
+  },
+  {
+   "classe": "err",
+   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
+   "sotto": "Nessun giro da 10 ore"
+  },
+  {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 7 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
@@ -41,7 +56,12 @@
   },
   {
    "classe": "info",
-   "titolo": "Diritto del lavoro: 2 slide arrivate",
+   "titolo": "Diritto del lavoro: lezione del 1 dic",
+   "sotto": "da fare · mancano 5 passi"
+  },
+  {
+   "classe": "info",
+   "titolo": "Diritto del lavoro: slide «Il contratto a termine (4)»",
    "sotto": "le controlla la routine"
   },
   {
@@ -99,7 +119,7 @@
    "nome": "Diritto del lavoro",
    "completate": 37,
    "ultima": "2026-11-30",
-   "da_lavorare": 0,
+   "da_lavorare": 1,
    "moodle": 0,
    "esame": "2026-12-15",
    "pdf_pagine": 45,
@@ -116,7 +136,7 @@
     },
     {
      "data": "2026-12-01",
-     "lezione": "prevista",
+     "lezione": "in corso",
      "revisione": false
     },
     {
