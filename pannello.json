@@ -1,6 +1,6 @@
 {
- "aggiornato": "01/12/2026 09:44",
- "routine": "a riposo",
+ "aggiornato": "01/12/2026 09:54",
+ "routine": "lavora",
  "esami": [
   {
    "data": "2026-12-14",
@@ -25,11 +25,6 @@
  ],
  "da_guardare": [
   {
-   "classe": "err",
-   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 11 ore"
-  },
-  {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 7 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
@@ -46,7 +41,7 @@
   },
   {
    "classe": "info",
-   "titolo": "Diritto del lavoro: slide «Il contratto a termine (4)»",
+   "titolo": "Diritto del lavoro: 3 slide arrivate",
    "sotto": "le controlla la routine"
   },
   {
