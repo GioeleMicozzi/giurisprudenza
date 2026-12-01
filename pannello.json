@@ -1,5 +1,5 @@
 {
- "aggiornato": "01/12/2026 09:03",
+ "aggiornato": "01/12/2026 09:13",
  "routine": "lavora",
  "esami": [
   {
@@ -30,11 +30,6 @@
    "sotto": "Nessun giro da 10 ore"
   },
   {
-   "classe": "err",
-   "titolo": "Accesso a NotebookLM",
-   "sotto": "Ultimo giro finito con errore (codice 2)"
-  },
-  {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 7 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
@@ -56,12 +51,12 @@
   },
   {
    "classe": "info",
-   "titolo": "Fondamenti dell'argomentazione normativa: 15 slide arrivate",
+   "titolo": "Fondamenti dell'argomentazione normativa: 11 slide arrivate",
    "sotto": "le controlla la routine"
   },
   {
    "classe": "info",
-   "titolo": "Sistemi giuridici comparati: 4 slide arrivate",
+   "titolo": "Sistemi giuridici comparati: 2 slide arrivate",
    "sotto": "le controlla la routine"
   },
   {
@@ -201,7 +196,7 @@
    "da_lavorare": 0,
    "moodle": 0,
    "esame": "2026-12-14",
-   "pdf_pagine": 48,
+   "pdf_pagine": 49,
    "norme": [
     28,
     35
