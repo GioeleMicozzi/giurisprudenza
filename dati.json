@@ -1,5 +1,5 @@
 {
- "aggiornato": "01/12/2026 09:27",
+ "aggiornato": "01/12/2026 09:28",
  "tipi": [
   {
    "tipo": "trascrizione",
@@ -58,6 +58,12 @@
    "link": "https://t.me/c/4330041943/13",
    "file": [
     {
+     "tipo": "slide",
+     "titolo": "Slide NotebookLM complete",
+     "data": "2026-12-01",
+     "link": "https://t.me/c/4330041943/13/199"
+    },
+    {
      "tipo": "cumulativo",
      "titolo": "Riassunto completo, aggiornato con il 27/11",
      "data": "2026-11-29",
@@ -74,12 +80,6 @@
      "titolo": "27/11 · Seminario - WTO, concorrenza e proprieta intellettuale",
      "data": "2026-11-27",
      "link": "https://t.me/c/4330041943/13/334"
-    },
-    {
-     "tipo": "slide",
-     "titolo": "Slide NotebookLM complete",
-     "data": "2026-11-26",
-     "link": "https://t.me/c/4330041943/13/199"
     },
     {
      "tipo": "audio",
