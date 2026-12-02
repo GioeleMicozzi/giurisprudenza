@@ -1,6 +1,6 @@
 {
- "aggiornato": "02/12/2026 10:46",
- "routine": "a riposo",
+ "aggiornato": "02/12/2026 10:56",
+ "routine": "lavora",
  "esami": [
   {
    "data": "2026-12-14",
@@ -25,6 +25,11 @@
  ],
  "da_guardare": [
   {
+   "classe": "err",
+   "titolo": "Accesso a NotebookLM",
+   "sotto": "Ultimo giro finito con errore (codice 2)"
+  },
+  {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 7 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
@@ -42,7 +47,7 @@
   {
    "classe": "info",
    "titolo": "Diritto del lavoro: lezione del 1 dic",
-   "sotto": "in lavorazione · mancano 4 passi"
+   "sotto": "in lavorazione"
   },
   {
    "classe": "info",
@@ -107,10 +112,10 @@
    "da_lavorare": 1,
    "moodle": 0,
    "esame": "2026-12-15",
-   "pdf_pagine": 45,
+   "pdf_pagine": 47,
    "norme": [
     82,
-    128
+    139
    ],
    "quiz": null,
    "giorni": [
