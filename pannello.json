@@ -1,5 +1,5 @@
 {
- "aggiornato": "02/12/2026 11:30",
+ "aggiornato": "02/12/2026 11:40",
  "routine": "lavora",
  "esami": [
   {
@@ -26,7 +26,7 @@
  "da_guardare": [
   {
    "classe": "err",
-   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
+   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
    "sotto": "Nessun giro da 3 ore"
   },
   {
@@ -46,12 +46,12 @@
   },
   {
    "classe": "info",
-   "titolo": "Diritto del lavoro: lezione del 2 nov",
-   "sotto": "da fare · mancano 5 passi"
+   "titolo": "Diritto del lavoro: lezione del 2 dic",
+   "sotto": "in lavorazione · mancano 4 passi"
   },
   {
    "classe": "info",
-   "titolo": "Diritto del lavoro: 2 slide arrivate",
+   "titolo": "Diritto del lavoro: slide «Il contratto a termine (4)»",
    "sotto": "le controlla la routine"
   },
   {
@@ -61,7 +61,7 @@
   },
   {
    "classe": "info",
-   "titolo": "Sistemi giuridici comparati: 7 slide arrivate",
+   "titolo": "Sistemi giuridici comparati: 5 slide arrivate",
    "sotto": "le controlla la routine"
   }
  ],
@@ -131,7 +131,7 @@
     },
     {
      "data": "2026-12-02",
-     "lezione": "prevista",
+     "lezione": "in corso",
      "revisione": false
     },
     {
