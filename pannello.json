@@ -1,5 +1,5 @@
 {
- "aggiornato": "02/12/2026 07:47",
+ "aggiornato": "02/12/2026 07:57",
  "routine": "a riposo",
  "esami": [
   {
@@ -33,11 +33,6 @@
    "classe": "err",
    "titolo": "PDF dei cumulativi",
    "sotto": "Nessun giro da 8 ore"
-  },
-  {
-   "classe": "err",
-   "titolo": "Accesso a NotebookLM",
-   "sotto": "Ultimo giro finito con errore (codice 2)"
   },
   {
    "classe": "err",
