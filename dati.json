@@ -1,5 +1,5 @@
 {
- "aggiornato": "02/12/2026 08:42",
+ "aggiornato": "02/12/2026 10:44",
  "tipi": [
   {
    "tipo": "trascrizione",
@@ -1070,6 +1070,12 @@
    "link": "https://t.me/c/4330041943/22",
    "file": [
     {
+     "tipo": "audio",
+     "titolo": "Audio dei video, tutti uniti",
+     "data": "2026-12-02",
+     "link": "https://t.me/c/4330041943/22/198"
+    },
+    {
      "tipo": "slide",
      "titolo": "Slide NotebookLM complete",
      "data": "2026-12-01",
@@ -1080,12 +1086,6 @@
      "titolo": "Riassunto completo",
      "data": "2026-12-01",
      "link": "https://t.me/c/4330041943/22/188"
-    },
-    {
-     "tipo": "audio",
-     "titolo": "Audio dei video, tutti uniti",
-     "data": "2026-12-01",
-     "link": "https://t.me/c/4330041943/22/198"
     },
     {
      "tipo": "cumulativo",
