@@ -1,5 +1,5 @@
 {
- "aggiornato": "02/12/2026 11:59",
+ "aggiornato": "02/12/2026 12:09",
  "routine": "lavora",
  "esami": [
   {
@@ -109,7 +109,7 @@
    "esame": "2026-12-15",
    "pdf_pagine": 47,
    "norme": [
-    82,
+    87,
     139
    ],
    "quiz": null,
