@@ -1,5 +1,5 @@
 {
- "aggiornato": "03/12/2026 08:43",
+ "aggiornato": "03/12/2026 08:53",
  "routine": "lavora",
  "esami": [
   {
@@ -30,11 +30,6 @@
    "sotto": "Nessun giro da 8 ore"
   },
   {
-   "classe": "err",
-   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 20 ore"
-  },
-  {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 7 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
@@ -48,6 +43,11 @@
    "classe": "warn",
    "titolo": "Diritto commerciale: 33 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
+  },
+  {
+   "classe": "info",
+   "titolo": "Diritto del lavoro: lezione del 2 dic",
+   "sotto": "in lavorazione · mancano 4 passi"
   },
   {
    "classe": "info",
@@ -107,9 +107,9 @@
   },
   {
    "nome": "Diritto del lavoro",
-   "completate": 39,
-   "ultima": "2026-12-02",
-   "da_lavorare": 0,
+   "completate": 38,
+   "ultima": "2026-12-01",
+   "da_lavorare": 1,
    "moodle": 0,
    "esame": "2026-12-15",
    "pdf_pagine": 50,
@@ -131,7 +131,7 @@
     },
     {
      "data": "2026-12-02",
-     "lezione": "fatta",
+     "lezione": "in corso",
      "revisione": false
     },
     {
