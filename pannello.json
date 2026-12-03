@@ -1,5 +1,5 @@
 {
- "aggiornato": "03/12/2026 09:33",
+ "aggiornato": "03/12/2026 09:43",
  "routine": "lavora",
  "esami": [
   {
@@ -43,6 +43,11 @@
    "classe": "info",
    "titolo": "Diritto del lavoro: lezione del 2 dic",
    "sotto": "in lavorazione · mancano 4 passi"
+  },
+  {
+   "classe": "info",
+   "titolo": "Sistemi giuridici comparati: lezione del 3 dic",
+   "sotto": "da fare · mancano 5 passi"
   },
   {
    "classe": "info",
@@ -193,7 +198,7 @@
    "nome": "Sistemi giuridici comparati",
    "completate": 20,
    "ultima": "2026-11-27",
-   "da_lavorare": 0,
+   "da_lavorare": 1,
    "moodle": 0,
    "esame": "2026-12-14",
    "pdf_pagine": 49,
@@ -220,7 +225,7 @@
     },
     {
      "data": "2026-12-03",
-     "lezione": "prevista",
+     "lezione": "in corso",
      "revisione": false
     },
     {
