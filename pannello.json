@@ -1,14 +1,14 @@
 {
- "aggiornato": "03/12/2026 09:43",
+ "aggiornato": "03/12/2026 09:53",
  "routine": "lavora",
  "esami": [
   {
    "data": "2026-12-14",
-   "materia": "Sistemi giuridici comparati"
+   "materia": "Diritto del lavoro"
   },
   {
-   "data": "2026-12-15",
-   "materia": "Diritto del lavoro"
+   "data": "2026-12-16",
+   "materia": "Fondamenti dell'argomentazione normativa"
   },
   {
    "data": "2026-12-17",
@@ -19,8 +19,8 @@
    "materia": "Diritto commerciale"
   },
   {
-   "data": "2027-01-20",
-   "materia": "Fondamenti dell'argomentazione normativa"
+   "data": "2027-01-19",
+   "materia": "Sistemi giuridici comparati"
   }
  ],
  "da_guardare": [
@@ -116,7 +116,7 @@
    "ultima": "2026-12-01",
    "da_lavorare": 1,
    "moodle": 0,
-   "esame": "2026-12-15",
+   "esame": "2026-12-14",
    "pdf_pagine": 50,
    "norme": [
     90,
@@ -158,8 +158,8 @@
    "ultima": "2026-11-27",
    "da_lavorare": 0,
    "moodle": 0,
-   "esame": "2027-01-20",
-   "pdf_pagine": 45,
+   "esame": "2026-12-16",
+   "pdf_pagine": 46,
    "norme": [
     8,
     10
@@ -200,7 +200,7 @@
    "ultima": "2026-11-27",
    "da_lavorare": 1,
    "moodle": 0,
-   "esame": "2026-12-14",
+   "esame": "2027-01-19",
    "pdf_pagine": 49,
    "norme": [
     28,
