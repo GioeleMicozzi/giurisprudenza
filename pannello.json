@@ -1,5 +1,5 @@
 {
- "aggiornato": "03/12/2026 03:42",
+ "aggiornato": "03/12/2026 08:23",
  "routine": "lavora",
  "esami": [
   {
@@ -26,18 +26,18 @@
  "da_guardare": [
   {
    "classe": "err",
-   "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 15 ore"
+   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
+   "sotto": "Nessun giro da 7 ore"
   },
   {
    "classe": "err",
-   "titolo": "Accesso a NotebookLM",
-   "sotto": "Ultimo giro finito con errore (codice 2)"
+   "titolo": "PDF dei cumulativi",
+   "sotto": "Nessun giro da 20 ore"
   },
   {
    "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 15 ore"
+   "sotto": "Nessun giro da 20 ore"
   },
   {
    "classe": "warn",
@@ -57,7 +57,7 @@
   {
    "classe": "info",
    "titolo": "Diritto del lavoro: lezione del 2 dic",
-   "sotto": "in lavorazione · mancano 4 passi"
+   "sotto": "in lavorazione · mancano 2 passi"
   },
   {
    "classe": "info",
@@ -125,7 +125,7 @@
    "pdf_pagine": 47,
    "norme": [
     87,
-    139
+    144
    ],
    "quiz": null,
    "giorni": [
