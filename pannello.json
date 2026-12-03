@@ -1,5 +1,5 @@
 {
- "aggiornato": "02/12/2026 22:52",
+ "aggiornato": "03/12/2026 03:42",
  "routine": "lavora",
  "esami": [
   {
@@ -26,18 +26,18 @@
  "da_guardare": [
   {
    "classe": "err",
-   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 11 ore"
+   "titolo": "PDF dei cumulativi",
+   "sotto": "Nessun giro da 15 ore"
   },
   {
    "classe": "err",
-   "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 10 ore"
+   "titolo": "Accesso a NotebookLM",
+   "sotto": "Ultimo giro finito con errore (codice 2)"
   },
   {
    "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 10 ore"
+   "sotto": "Nessun giro da 15 ore"
   },
   {
    "classe": "warn",
@@ -155,7 +155,7 @@
      "revisione": false
     }
    ],
-   "revisione": "giovedì 3 dic, se c'è lezione"
+   "revisione": "oggi, se c'è lezione"
   },
   {
    "nome": "Fondamenti dell'argomentazione normativa",
@@ -183,7 +183,7 @@
     },
     {
      "data": "2026-12-02",
-     "lezione": "prevista",
+     "lezione": null,
      "revisione": false
     },
     {
@@ -225,7 +225,7 @@
     },
     {
      "data": "2026-12-02",
-     "lezione": "prevista",
+     "lezione": null,
      "revisione": false
     },
     {
