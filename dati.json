@@ -1,5 +1,5 @@
 {
- "aggiornato": "03/12/2026 09:10",
+ "aggiornato": "03/12/2026 09:22",
  "tipi": [
   {
    "tipo": "trascrizione",
@@ -137,6 +137,12 @@
    "link": "https://t.me/c/4330041943/16",
    "file": [
     {
+     "tipo": "slide",
+     "titolo": "Slide NotebookLM complete",
+     "data": "2026-12-03",
+     "link": "https://t.me/c/4330041943/16/317"
+    },
+    {
      "tipo": "cumulativo",
      "titolo": "Riassunto completo",
      "data": "2026-12-03",
@@ -147,12 +153,6 @@
      "titolo": "Argomenti dell'orale dopo il parziale: diritto sindacale, licenziamenti e TFR (senza fonti)",
      "data": "2026-12-03",
      "link": "https://t.me/c/4330041943/16/345"
-    },
-    {
-     "tipo": "slide",
-     "titolo": "Slide NotebookLM complete",
-     "data": "2026-12-02",
-     "link": "https://t.me/c/4330041943/16/317"
     },
     {
      "tipo": "audio",
