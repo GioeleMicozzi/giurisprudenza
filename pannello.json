@@ -1,5 +1,5 @@
 {
- "aggiornato": "04/12/2026 10:51",
+ "aggiornato": "04/12/2026 11:01",
  "routine": "lavora",
  "esami": [
   {
@@ -27,12 +27,7 @@
   {
    "classe": "err",
    "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 24 ore"
-  },
-  {
-   "classe": "err",
-   "titolo": "Accesso a NotebookLM",
-   "sotto": "Ultimo giro finito con errore (codice 2)"
+   "sotto": "Nessun giro da 25 ore"
   },
   {
    "classe": "warn",
