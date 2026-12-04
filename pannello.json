@@ -1,6 +1,6 @@
 {
- "aggiornato": "03/12/2026 11:03",
- "routine": "lavora",
+ "aggiornato": "04/12/2026 10:41",
+ "routine": "turno occupato",
  "esami": [
   {
    "data": "2026-12-14",
@@ -25,6 +25,11 @@
  ],
  "da_guardare": [
   {
+   "classe": "err",
+   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
+   "sotto": "Nessun giro da 24 ore"
+  },
+  {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 8 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
@@ -43,6 +48,11 @@
    "classe": "info",
    "titolo": "Diritto del lavoro: lezione del 2 dic",
    "sotto": "in lavorazione · mancano 4 passi"
+  },
+  {
+   "classe": "info",
+   "titolo": "Diritto del lavoro: lezione del 3 dic",
+   "sotto": "da fare · mancano 5 passi"
   },
   {
    "classe": "info",
@@ -114,7 +124,7 @@
    "nome": "Diritto del lavoro",
    "completate": 38,
    "ultima": "2026-12-01",
-   "da_lavorare": 1,
+   "da_lavorare": 2,
    "moodle": 0,
    "esame": "2026-12-14",
    "pdf_pagine": 53,
@@ -141,7 +151,7 @@
     },
     {
      "data": "2026-12-03",
-     "lezione": "prevista",
+     "lezione": "in corso",
      "revisione": true
     },
     {
@@ -150,7 +160,7 @@
      "revisione": false
     }
    ],
-   "revisione": "oggi, se c'è lezione"
+   "revisione": "giovedì 3 dic, la lezione è ancora da lavorare"
   },
   {
    "nome": "Fondamenti dell'argomentazione normativa",
@@ -192,7 +202,7 @@
      "revisione": true
     }
    ],
-   "revisione": "venerdì 4 dic, se c'è lezione"
+   "revisione": "oggi, se c'è lezione"
   },
   {
    "nome": "Sistemi giuridici comparati",
@@ -234,7 +244,7 @@
      "revisione": true
     }
    ],
-   "revisione": "venerdì 4 dic, se c'è lezione"
+   "revisione": "oggi, se c'è lezione"
   },
   {
    "nome": "Diritto commerciale",
@@ -276,7 +286,7 @@
      "revisione": true
     }
    ],
-   "revisione": "venerdì 4 dic, se c'è lezione"
+   "revisione": "oggi, se c'è lezione"
   }
  ]
 }
