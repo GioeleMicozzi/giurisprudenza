@@ -1,6 +1,6 @@
 {
- "aggiornato": "04/12/2026 10:41",
- "routine": "turno occupato",
+ "aggiornato": "04/12/2026 10:51",
+ "routine": "lavora",
  "esami": [
   {
    "data": "2026-12-14",
@@ -30,9 +30,19 @@
    "sotto": "Nessun giro da 24 ore"
   },
   {
+   "classe": "err",
+   "titolo": "Accesso a NotebookLM",
+   "sotto": "Ultimo giro finito con errore (codice 2)"
+  },
+  {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 8 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
+  },
+  {
+   "classe": "warn",
+   "titolo": "Sistemi giuridici comparati: lezione del 3 dic",
+   "sotto": "aspetta i materiali su Moodle"
   },
   {
    "classe": "warn",
@@ -52,11 +62,6 @@
   {
    "classe": "info",
    "titolo": "Diritto del lavoro: lezione del 3 dic",
-   "sotto": "da fare · mancano 5 passi"
-  },
-  {
-   "classe": "info",
-   "titolo": "Sistemi giuridici comparati: lezione del 3 dic",
    "sotto": "in lavorazione · mancano 4 passi"
   },
   {
@@ -130,7 +135,7 @@
    "pdf_pagine": 53,
    "norme": [
     106,
-    163
+    162
    ],
    "quiz": null,
    "giorni": [
@@ -209,7 +214,7 @@
    "completate": 20,
    "ultima": "2026-11-27",
    "da_lavorare": 1,
-   "moodle": 0,
+   "moodle": 1,
    "esame": "2027-01-19",
    "pdf_pagine": 49,
    "norme": [
