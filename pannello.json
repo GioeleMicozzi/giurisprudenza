@@ -1,5 +1,5 @@
 {
- "aggiornato": "04/12/2026 11:12",
+ "aggiornato": "04/12/2026 11:42",
  "routine": "lavora",
  "esami": [
   {
@@ -24,11 +24,6 @@
   }
  ],
  "da_guardare": [
-  {
-   "classe": "err",
-   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 25 ore"
-  },
   {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 8 norme da guardare",
@@ -76,7 +71,7 @@
   },
   {
    "classe": "info",
-   "titolo": "Sistemi giuridici comparati: 11 slide arrivate",
+   "titolo": "Sistemi giuridici comparati: 13 slide arrivate",
    "sotto": "le controlla la routine"
   }
  ],
