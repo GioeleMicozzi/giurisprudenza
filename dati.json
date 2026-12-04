@@ -1,5 +1,5 @@
 {
- "aggiornato": "04/12/2026 15:25",
+ "aggiornato": "04/12/2026 15:26",
  "tipi": [
   {
    "tipo": "trascrizione",
@@ -1100,6 +1100,12 @@
    "link": "https://t.me/c/4330041943/22",
    "file": [
     {
+     "tipo": "slide",
+     "titolo": "Slide NotebookLM complete",
+     "data": "2026-12-04",
+     "link": "https://t.me/c/4330041943/22/196"
+    },
+    {
      "tipo": "cumulativo",
      "titolo": "Riassunto completo frequentanti: tutti gli argomenti del programma dei frequentanti, senza Prussia, Austria, ZGB e paesi nordici",
      "data": "2026-12-04",
@@ -1116,12 +1122,6 @@
      "titolo": "Argomenti dell'orale dopo il parziale: la civil law, dalle origini al BGB, e Law and Music (senza fonti)",
      "data": "2026-12-04",
      "link": "https://t.me/c/4330041943/22/344"
-    },
-    {
-     "tipo": "slide",
-     "titolo": "Slide NotebookLM complete",
-     "data": "2026-12-03",
-     "link": "https://t.me/c/4330041943/22/196"
     },
     {
      "tipo": "audio",
