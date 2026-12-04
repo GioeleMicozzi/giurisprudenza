@@ -1,5 +1,5 @@
 {
- "aggiornato": "04/12/2026 11:42",
+ "aggiornato": "04/12/2026 11:52",
  "routine": "lavora",
  "esami": [
   {
@@ -25,8 +25,13 @@
  ],
  "da_guardare": [
   {
+   "classe": "err",
+   "titolo": "Accesso a NotebookLM",
+   "sotto": "Ultimo giro finito con errore (codice 2)"
+  },
+  {
    "classe": "warn",
-   "titolo": "Diritto del lavoro: 8 norme da guardare",
+   "titolo": "Diritto del lavoro: 7 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
   },
   {
@@ -124,7 +129,7 @@
    "esame": "2026-12-14",
    "pdf_pagine": 53,
    "norme": [
-    106,
+    107,
     162
    ],
    "quiz": null,
