@@ -1,5 +1,5 @@
 {
- "aggiornato": "04/12/2026 10:56",
+ "aggiornato": "04/12/2026 10:57",
  "tipi": [
   {
    "tipo": "trascrizione",
@@ -1101,6 +1101,12 @@
    "file": [
     {
      "tipo": "cumulativo",
+     "titolo": "Riassunto completo",
+     "data": "2026-12-04",
+     "link": "https://t.me/c/4330041943/22/188"
+    },
+    {
+     "tipo": "cumulativo",
      "titolo": "Argomenti dell'orale dopo il parziale: la civil law, dalle origini al BGB, e Law and Music (senza fonti)",
      "data": "2026-12-04",
      "link": "https://t.me/c/4330041943/22/344"
@@ -1110,12 +1116,6 @@
      "titolo": "Slide NotebookLM complete",
      "data": "2026-12-03",
      "link": "https://t.me/c/4330041943/22/196"
-    },
-    {
-     "tipo": "cumulativo",
-     "titolo": "Riassunto completo",
-     "data": "2026-12-03",
-     "link": "https://t.me/c/4330041943/22/188"
     },
     {
      "tipo": "audio",
