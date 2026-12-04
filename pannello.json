@@ -1,5 +1,5 @@
 {
- "aggiornato": "04/12/2026 11:01",
+ "aggiornato": "04/12/2026 11:12",
  "routine": "lavora",
  "esami": [
   {
@@ -211,7 +211,7 @@
    "da_lavorare": 1,
    "moodle": 1,
    "esame": "2027-01-19",
-   "pdf_pagine": 49,
+   "pdf_pagine": 48,
    "norme": [
     28,
     35
@@ -253,7 +253,7 @@
    "da_lavorare": 0,
    "moodle": 0,
    "esame": "2027-01-18",
-   "pdf_pagine": 37,
+   "pdf_pagine": 36,
    "norme": [
     187,
     280
