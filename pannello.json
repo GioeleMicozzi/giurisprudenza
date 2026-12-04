@@ -1,5 +1,5 @@
 {
- "aggiornato": "04/12/2026 12:02",
+ "aggiornato": "04/12/2026 12:12",
  "routine": "lavora",
  "esami": [
   {
@@ -83,7 +83,7 @@
    "da_lavorare": 0,
    "moodle": 0,
    "esame": "2026-12-17",
-   "pdf_pagine": 25,
+   "pdf_pagine": 27,
    "norme": null,
    "quiz": null,
    "giorni": [
