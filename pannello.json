@@ -1,5 +1,5 @@
 {
- "aggiornato": "06/12/2026 04:01",
+ "aggiornato": "07/12/2026 04:35",
  "routine": "lavora",
  "esami": [
   {
@@ -27,12 +27,12 @@
   {
    "classe": "err",
    "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 37 ore"
+   "sotto": "Nessun giro da 61 ore"
   },
   {
    "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 37 ore"
+   "sotto": "Nessun giro da 20 ore"
   },
   {
    "classe": "err",
@@ -42,12 +42,17 @@
   {
    "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 37 ore"
+   "sotto": "Nessun giro da 13 ore"
   },
   {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 7 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
+  },
+  {
+   "classe": "warn",
+   "titolo": "Diritto del lavoro: esame lunedì 14 dic",
+   "sotto": "tra 7 giorni"
   },
   {
    "classe": "warn",
@@ -108,27 +113,27 @@
    "quiz": null,
    "giorni": [
     {
-     "data": "2026-11-30",
+     "data": "2026-12-07",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-01",
+     "data": "2026-12-08",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-02",
+     "data": "2026-12-09",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-03",
+     "data": "2026-12-10",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-04",
+     "data": "2026-12-11",
      "lezione": null,
      "revisione": false
     }
@@ -150,32 +155,32 @@
    "quiz": null,
    "giorni": [
     {
-     "data": "2026-11-30",
-     "lezione": "fatta",
+     "data": "2026-12-07",
+     "lezione": "prevista",
      "revisione": false
     },
     {
-     "data": "2026-12-01",
-     "lezione": "fatta",
+     "data": "2026-12-08",
+     "lezione": "prevista",
      "revisione": false
     },
     {
-     "data": "2026-12-02",
-     "lezione": "in corso",
+     "data": "2026-12-09",
+     "lezione": "prevista",
      "revisione": false
     },
     {
-     "data": "2026-12-03",
-     "lezione": "in corso",
+     "data": "2026-12-10",
+     "lezione": "prevista",
      "revisione": true
     },
     {
-     "data": "2026-12-04",
+     "data": "2026-12-11",
      "lezione": null,
      "revisione": false
     }
    ],
-   "revisione": "giovedì 3 dic, la lezione è ancora da lavorare"
+   "revisione": "giovedì 10 dic, se c'è lezione"
   },
   {
    "nome": "Fondamenti dell'argomentazione normativa",
@@ -192,29 +197,29 @@
    "quiz": 162,
    "giorni": [
     {
-     "data": "2026-11-30",
+     "data": "2026-12-07",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-01",
+     "data": "2026-12-08",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-02",
+     "data": "2026-12-09",
+     "lezione": "prevista",
+     "revisione": false
+    },
+    {
+     "data": "2026-12-10",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-03",
-     "lezione": null,
-     "revisione": false
-    },
-    {
-     "data": "2026-12-04",
-     "lezione": null,
-     "revisione": false
+     "data": "2026-12-11",
+     "lezione": "prevista",
+     "revisione": true
     }
    ],
    "revisione": "venerdì 11 dic, se c'è lezione"
@@ -234,29 +239,29 @@
    "quiz": 13,
    "giorni": [
     {
-     "data": "2026-11-30",
+     "data": "2026-12-07",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-01",
+     "data": "2026-12-08",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-02",
-     "lezione": null,
+     "data": "2026-12-09",
+     "lezione": "prevista",
      "revisione": false
     },
     {
-     "data": "2026-12-03",
-     "lezione": "in corso",
+     "data": "2026-12-10",
+     "lezione": "prevista",
      "revisione": false
     },
     {
-     "data": "2026-12-04",
-     "lezione": null,
-     "revisione": false
+     "data": "2026-12-11",
+     "lezione": "prevista",
+     "revisione": true
     }
    ],
    "revisione": "venerdì 11 dic, se c'è lezione"
@@ -276,29 +281,29 @@
    "quiz": null,
    "giorni": [
     {
-     "data": "2026-11-30",
+     "data": "2026-12-07",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-01",
+     "data": "2026-12-08",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-02",
+     "data": "2026-12-09",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-03",
+     "data": "2026-12-10",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-04",
-     "lezione": null,
-     "revisione": false
+     "data": "2026-12-11",
+     "lezione": "prevista",
+     "revisione": true
     }
    ],
    "revisione": "venerdì 11 dic, se c'è lezione"
