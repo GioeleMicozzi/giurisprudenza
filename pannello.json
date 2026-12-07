@@ -1,6 +1,6 @@
 {
- "aggiornato": "07/12/2026 20:25",
- "routine": "lavora",
+ "aggiornato": "07/12/2026 20:45",
+ "routine": "a riposo",
  "esami": [
   {
    "data": "2026-12-14",
@@ -30,18 +30,8 @@
  "da_guardare": [
   {
    "classe": "err",
-   "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 36 ore"
-  },
-  {
-   "classe": "err",
-   "titolo": "Accesso a NotebookLM",
-   "sotto": "Ultimo giro finito con errore (codice 2)"
-  },
-  {
-   "classe": "err",
-   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 29 ore"
+   "titolo": "Trascrizioni con AI Studio",
+   "sotto": "Non è caricato"
   },
   {
    "classe": "warn",
