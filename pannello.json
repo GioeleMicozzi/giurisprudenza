@@ -1,9 +1,13 @@
 {
- "aggiornato": "07/12/2026 20:05",
- "routine": "turno occupato",
+ "aggiornato": "07/12/2026 20:15",
+ "routine": "lavora",
  "esami": [
   {
    "data": "2026-12-14",
+   "materia": "Diritto del lavoro"
+  },
+  {
+   "data": "2026-12-15",
    "materia": "Diritto del lavoro"
   },
   {
@@ -33,11 +37,6 @@
    "classe": "err",
    "titolo": "PDF dei cumulativi",
    "sotto": "Nessun giro da 36 ore"
-  },
-  {
-   "classe": "err",
-   "titolo": "Accesso a NotebookLM",
-   "sotto": "Ultimo giro finito con errore (codice 2)"
   },
   {
    "classe": "err",
@@ -71,13 +70,8 @@
   },
   {
    "classe": "info",
-   "titolo": "Diritto del lavoro: lezione del 2 dic",
-   "sotto": "in lavorazione · mancano 4 passi"
-  },
-  {
-   "classe": "info",
    "titolo": "Diritto del lavoro: lezione del 3 dic",
-   "sotto": "in lavorazione · mancano 4 passi"
+   "sotto": "in lavorazione · mancano 2 passi"
   },
   {
    "classe": "info",
@@ -142,9 +136,9 @@
   },
   {
    "nome": "Diritto del lavoro",
-   "completate": 38,
-   "ultima": "2026-12-01",
-   "da_lavorare": 2,
+   "completate": 39,
+   "ultima": "2026-12-02",
+   "da_lavorare": 1,
    "moodle": 0,
    "esame": "2026-12-14",
    "pdf_pagine": 53,
