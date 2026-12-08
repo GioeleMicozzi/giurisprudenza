@@ -1,5 +1,5 @@
 {
- "aggiornato": "08/12/2026 19:50",
+ "aggiornato": "08/12/2026 20:00",
  "routine": "a riposo",
  "esami": [
   {
@@ -28,16 +28,6 @@
   }
  ],
  "da_guardare": [
-  {
-   "classe": "err",
-   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 24 ore"
-  },
-  {
-   "classe": "err",
-   "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 23 ore"
-  },
   {
    "classe": "err",
    "titolo": "Trascrizioni con AI Studio",
@@ -95,7 +85,7 @@
   },
   {
    "classe": "info",
-   "titolo": "Fondamenti dell'argomentazione normativa: 14 slide arrivate",
+   "titolo": "Fondamenti dell'argomentazione normativa: 15 slide arrivate",
    "sotto": "le controlla la routine"
   },
   {
