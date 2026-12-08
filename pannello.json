@@ -1,5 +1,5 @@
 {
- "aggiornato": "08/12/2026 21:23",
+ "aggiornato": "08/12/2026 21:33",
  "routine": "turno occupato",
  "esami": [
   {
@@ -32,11 +32,6 @@
    "classe": "err",
    "titolo": "Trascrizioni con AI Studio",
    "sotto": "Non è caricato"
-  },
-  {
-   "classe": "err",
-   "titolo": "Accesso a NotebookLM",
-   "sotto": "Ultimo giro finito con errore (codice 2)"
   },
   {
    "classe": "warn",
