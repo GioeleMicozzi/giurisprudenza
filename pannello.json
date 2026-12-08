@@ -1,5 +1,5 @@
 {
- "aggiornato": "07/12/2026 20:56",
+ "aggiornato": "08/12/2026 19:50",
  "routine": "a riposo",
  "esami": [
   {
@@ -30,6 +30,16 @@
  "da_guardare": [
   {
    "classe": "err",
+   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
+   "sotto": "Nessun giro da 24 ore"
+  },
+  {
+   "classe": "err",
+   "titolo": "PDF dei cumulativi",
+   "sotto": "Nessun giro da 23 ore"
+  },
+  {
+   "classe": "err",
    "titolo": "Trascrizioni con AI Studio",
    "sotto": "Non è caricato"
   },
@@ -39,6 +49,11 @@
    "sotto": "Ultimo giro finito con errore (codice 2)"
   },
   {
+   "classe": "err",
+   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
+   "sotto": "Nessun giro da 23 ore"
+  },
+  {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 7 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
@@ -46,7 +61,7 @@
   {
    "classe": "warn",
    "titolo": "Diritto del lavoro: esame lunedì 14 dic",
-   "sotto": "tra 7 giorni"
+   "sotto": "tra 6 giorni"
   },
   {
    "classe": "warn",
@@ -145,7 +160,7 @@
    "giorni": [
     {
      "data": "2026-12-07",
-     "lezione": "prevista",
+     "lezione": null,
      "revisione": false
     },
     {
