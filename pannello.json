@@ -1,5 +1,5 @@
 {
- "aggiornato": "08/12/2026 21:53",
+ "aggiornato": "09/12/2026 10:13",
  "routine": "turno occupato",
  "esami": [
   {
@@ -30,6 +30,11 @@
  "da_guardare": [
   {
    "classe": "err",
+   "titolo": "PDF dei cumulativi",
+   "sotto": "Nessun giro da 11 ore"
+  },
+  {
+   "classe": "err",
    "titolo": "Trascrizioni con AI Studio",
    "sotto": "Non è caricato"
   },
@@ -39,6 +44,11 @@
    "sotto": "Ultimo giro finito con errore (codice 2)"
   },
   {
+   "classe": "err",
+   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
+   "sotto": "Nessun giro da 11 ore"
+  },
+  {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 7 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
@@ -46,7 +56,12 @@
   {
    "classe": "warn",
    "titolo": "Diritto del lavoro: esame lunedì 14 dic",
-   "sotto": "tra 6 giorni"
+   "sotto": "tra 5 giorni"
+  },
+  {
+   "classe": "warn",
+   "titolo": "Fondamenti dell'argomentazione normativa: esame mercoledì 16 dic",
+   "sotto": "tra 7 giorni"
   },
   {
    "classe": "warn",
@@ -150,7 +165,7 @@
     },
     {
      "data": "2026-12-08",
-     "lezione": "prevista",
+     "lezione": null,
      "revisione": false
     },
     {
