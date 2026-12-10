@@ -1,5 +1,5 @@
 {
- "aggiornato": "10/12/2026 10:17",
+ "aggiornato": "10/12/2026 10:37",
  "routine": "turno occupato",
  "esami": [
   {
@@ -32,11 +32,6 @@
    "classe": "err",
    "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
    "sotto": "Nessun giro da 25 ore"
-  },
-  {
-   "classe": "err",
-   "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 35 ore"
   },
   {
    "classe": "err",
