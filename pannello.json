@@ -1,5 +1,5 @@
 {
- "aggiornato": "09/12/2026 10:13",
+ "aggiornato": "10/12/2026 09:57",
  "routine": "turno occupato",
  "esami": [
   {
@@ -31,7 +31,7 @@
   {
    "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 11 ore"
+   "sotto": "Nessun giro da 35 ore"
   },
   {
    "classe": "err",
@@ -46,7 +46,12 @@
   {
    "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 11 ore"
+   "sotto": "Nessun giro da 35 ore"
+  },
+  {
+   "classe": "warn",
+   "titolo": "Inglese: esame giovedì 17 dic",
+   "sotto": "tra 7 giorni"
   },
   {
    "classe": "warn",
@@ -56,12 +61,12 @@
   {
    "classe": "warn",
    "titolo": "Diritto del lavoro: esame lunedì 14 dic",
-   "sotto": "tra 5 giorni"
+   "sotto": "tra 4 giorni"
   },
   {
    "classe": "warn",
    "titolo": "Fondamenti dell'argomentazione normativa: esame mercoledì 16 dic",
-   "sotto": "tra 7 giorni"
+   "sotto": "tra 6 giorni"
   },
   {
    "classe": "warn",
@@ -170,7 +175,7 @@
     },
     {
      "data": "2026-12-09",
-     "lezione": "prevista",
+     "lezione": null,
      "revisione": false
     },
     {
@@ -184,7 +189,7 @@
      "revisione": false
     }
    ],
-   "revisione": "giovedì 10 dic, se c'è lezione"
+   "revisione": "oggi, se c'è lezione"
   },
   {
    "nome": "Fondamenti dell'argomentazione normativa",
@@ -212,7 +217,7 @@
     },
     {
      "data": "2026-12-09",
-     "lezione": "prevista",
+     "lezione": null,
      "revisione": false
     },
     {
@@ -254,7 +259,7 @@
     },
     {
      "data": "2026-12-09",
-     "lezione": "prevista",
+     "lezione": null,
      "revisione": false
     },
     {
