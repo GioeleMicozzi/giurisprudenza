@@ -1,5 +1,5 @@
 {
- "aggiornato": "11/12/2026 21:39",
+ "aggiornato": "11/12/2026 21:49",
  "routine": "turno occupato",
  "esami": [
   {
@@ -32,11 +32,6 @@
    "classe": "err",
    "titolo": "Diritto del lavoro: esame lunedì 14 dic",
    "sotto": "tra 3 giorni"
-  },
-  {
-   "classe": "err",
-   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 35 ore"
   },
   {
    "classe": "err",
