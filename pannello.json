@@ -1,5 +1,5 @@
 {
- "aggiornato": "11/12/2026 20:59",
+ "aggiornato": "11/12/2026 21:09",
  "routine": "turno occupato",
  "esami": [
   {
@@ -40,18 +40,8 @@
   },
   {
    "classe": "err",
-   "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 34 ore"
-  },
-  {
-   "classe": "err",
    "titolo": "Trascrizioni con AI Studio",
    "sotto": "Non è caricato"
-  },
-  {
-   "classe": "err",
-   "titolo": "Accesso a NotebookLM",
-   "sotto": "Ultimo giro finito con errore (codice 2)"
   },
   {
    "classe": "err",
