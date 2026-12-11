@@ -1,5 +1,5 @@
 {
- "aggiornato": "10/12/2026 14:44",
+ "aggiornato": "11/12/2026 13:16",
  "routine": "turno occupato",
  "esami": [
   {
@@ -30,8 +30,18 @@
  "da_guardare": [
   {
    "classe": "err",
+   "titolo": "Diritto del lavoro: esame lunedì 14 dic",
+   "sotto": "tra 3 giorni"
+  },
+  {
+   "classe": "err",
+   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
+   "sotto": "Nessun giro da 26 ore"
+  },
+  {
+   "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 4 ore"
+   "sotto": "Nessun giro da 27 ore"
   },
   {
    "classe": "err",
@@ -40,13 +50,18 @@
   },
   {
    "classe": "err",
+   "titolo": "Accesso a NotebookLM",
+   "sotto": "Ultimo giro finito con errore (codice 2)"
+  },
+  {
+   "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 4 ore"
+   "sotto": "Nessun giro da 26 ore"
   },
   {
    "classe": "warn",
    "titolo": "Inglese: esame giovedì 17 dic",
-   "sotto": "tra 7 giorni"
+   "sotto": "tra 6 giorni"
   },
   {
    "classe": "warn",
@@ -55,13 +70,8 @@
   },
   {
    "classe": "warn",
-   "titolo": "Diritto del lavoro: esame lunedì 14 dic",
-   "sotto": "tra 4 giorni"
-  },
-  {
-   "classe": "warn",
    "titolo": "Fondamenti dell'argomentazione normativa: esame mercoledì 16 dic",
-   "sotto": "tra 6 giorni"
+   "sotto": "tra 5 giorni"
   },
   {
    "classe": "warn",
@@ -175,8 +185,8 @@
     },
     {
      "data": "2026-12-10",
-     "lezione": "prevista",
-     "revisione": true
+     "lezione": null,
+     "revisione": false
     },
     {
      "data": "2026-12-11",
@@ -184,7 +194,7 @@
      "revisione": false
     }
    ],
-   "revisione": "oggi, se c'è lezione"
+   "revisione": "giovedì 17 dic, se c'è lezione"
   },
   {
    "nome": "Fondamenti dell'argomentazione normativa",
@@ -226,7 +236,7 @@
      "revisione": true
     }
    ],
-   "revisione": "venerdì 11 dic, se c'è lezione"
+   "revisione": "oggi, se c'è lezione"
   },
   {
    "nome": "Sistemi giuridici comparati",
@@ -259,7 +269,7 @@
     },
     {
      "data": "2026-12-10",
-     "lezione": "prevista",
+     "lezione": null,
      "revisione": false
     },
     {
@@ -268,7 +278,7 @@
      "revisione": true
     }
    ],
-   "revisione": "venerdì 11 dic, se c'è lezione"
+   "revisione": "oggi, se c'è lezione"
   },
   {
    "nome": "Diritto commerciale",
@@ -310,7 +320,7 @@
      "revisione": true
     }
    ],
-   "revisione": "venerdì 11 dic, se c'è lezione"
+   "revisione": "oggi, se c'è lezione"
   }
  ]
 }
