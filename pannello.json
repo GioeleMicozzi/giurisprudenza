@@ -1,5 +1,5 @@
 {
- "aggiornato": "11/12/2026 21:49",
+ "aggiornato": "12/12/2026 12:17",
  "routine": "turno occupato",
  "esami": [
   {
@@ -31,7 +31,12 @@
   {
    "classe": "err",
    "titolo": "Diritto del lavoro: esame lunedì 14 dic",
-   "sotto": "tra 3 giorni"
+   "sotto": "tra 2 giorni"
+  },
+  {
+   "classe": "err",
+   "titolo": "PDF dei cumulativi",
+   "sotto": "Nessun giro da 15 ore"
   },
   {
    "classe": "err",
@@ -44,9 +49,14 @@
    "sotto": "Ultimo giro finito con errore (codice 2)"
   },
   {
+   "classe": "err",
+   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
+   "sotto": "Nessun giro da 15 ore"
+  },
+  {
    "classe": "warn",
    "titolo": "Inglese: esame giovedì 17 dic",
-   "sotto": "tra 6 giorni"
+   "sotto": "tra 5 giorni"
   },
   {
    "classe": "warn",
@@ -56,7 +66,7 @@
   {
    "classe": "warn",
    "titolo": "Fondamenti dell'argomentazione normativa: esame mercoledì 16 dic",
-   "sotto": "tra 5 giorni"
+   "sotto": "tra 4 giorni"
   },
   {
    "classe": "warn",
@@ -217,11 +227,11 @@
     },
     {
      "data": "2026-12-11",
-     "lezione": "prevista",
-     "revisione": true
+     "lezione": null,
+     "revisione": false
     }
    ],
-   "revisione": "oggi, se c'è lezione"
+   "revisione": "nessuna lezione dal 27 nov"
   },
   {
    "nome": "Sistemi giuridici comparati",
@@ -259,11 +269,11 @@
     },
     {
      "data": "2026-12-11",
-     "lezione": "prevista",
-     "revisione": true
+     "lezione": null,
+     "revisione": false
     }
    ],
-   "revisione": "oggi, se c'è lezione"
+   "revisione": "venerdì 18 dic, se c'è lezione"
   },
   {
    "nome": "Diritto commerciale",
@@ -301,11 +311,11 @@
     },
     {
      "data": "2026-12-11",
-     "lezione": "prevista",
-     "revisione": true
+     "lezione": null,
+     "revisione": false
     }
    ],
-   "revisione": "oggi, se c'è lezione"
+   "revisione": "nessuna lezione dal 27 nov"
   }
  ]
 }
