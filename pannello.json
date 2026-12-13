@@ -1,5 +1,5 @@
 {
- "aggiornato": "12/12/2026 12:17",
+ "aggiornato": "13/12/2026 09:15",
  "routine": "turno occupato",
  "esami": [
   {
@@ -31,12 +31,22 @@
   {
    "classe": "err",
    "titolo": "Diritto del lavoro: esame lunedì 14 dic",
-   "sotto": "tra 2 giorni"
+   "sotto": "tra 1 giorni"
+  },
+  {
+   "classe": "err",
+   "titolo": "Fondamenti dell'argomentazione normativa: esame mercoledì 16 dic",
+   "sotto": "tra 3 giorni"
+  },
+  {
+   "classe": "err",
+   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
+   "sotto": "Nessun giro da 36 ore"
   },
   {
    "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 15 ore"
+   "sotto": "Nessun giro da 18 ore"
   },
   {
    "classe": "err",
@@ -51,22 +61,17 @@
   {
    "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 15 ore"
+   "sotto": "Nessun giro da 36 ore"
   },
   {
    "classe": "warn",
    "titolo": "Inglese: esame giovedì 17 dic",
-   "sotto": "tra 5 giorni"
+   "sotto": "tra 4 giorni"
   },
   {
    "classe": "warn",
    "titolo": "Diritto del lavoro: 7 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
-  },
-  {
-   "classe": "warn",
-   "titolo": "Fondamenti dell'argomentazione normativa: esame mercoledì 16 dic",
-   "sotto": "tra 4 giorni"
   },
   {
    "classe": "warn",
