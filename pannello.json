@@ -1,5 +1,5 @@
 {
- "aggiornato": "14/12/2026 12:02",
+ "aggiornato": "14/12/2026 12:12",
  "routine": "turno occupato",
  "esami": [
   {
@@ -52,11 +52,6 @@
    "classe": "err",
    "titolo": "Accesso a NotebookLM",
    "sotto": "Ultimo giro finito con errore (codice 2)"
-  },
-  {
-   "classe": "err",
-   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 8 ore"
   },
   {
    "classe": "warn",
