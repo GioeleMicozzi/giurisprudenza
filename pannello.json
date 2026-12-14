@@ -1,5 +1,5 @@
 {
- "aggiornato": "13/12/2026 09:15",
+ "aggiornato": "14/12/2026 10:03",
  "routine": "turno occupato",
  "esami": [
   {
@@ -30,23 +30,28 @@
  "da_guardare": [
   {
    "classe": "err",
-   "titolo": "Diritto del lavoro: esame lunedì 14 dic",
-   "sotto": "tra 1 giorni"
-  },
-  {
-   "classe": "err",
-   "titolo": "Fondamenti dell'argomentazione normativa: esame mercoledì 16 dic",
+   "titolo": "Inglese: esame giovedì 17 dic",
    "sotto": "tra 3 giorni"
   },
   {
    "classe": "err",
+   "titolo": "Diritto del lavoro: esame lunedì 14 dic",
+   "sotto": "tra 0 giorni"
+  },
+  {
+   "classe": "err",
+   "titolo": "Fondamenti dell'argomentazione normativa: esame mercoledì 16 dic",
+   "sotto": "tra 2 giorni"
+  },
+  {
+   "classe": "err",
    "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 36 ore"
+   "sotto": "Nessun giro da 60 ore"
   },
   {
    "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 18 ore"
+   "sotto": "Nessun giro da 42 ore"
   },
   {
    "classe": "err",
@@ -57,16 +62,6 @@
    "classe": "err",
    "titolo": "Accesso a NotebookLM",
    "sotto": "Ultimo giro finito con errore (codice 2)"
-  },
-  {
-   "classe": "err",
-   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 36 ore"
-  },
-  {
-   "classe": "warn",
-   "titolo": "Inglese: esame giovedì 17 dic",
-   "sotto": "tra 4 giorni"
   },
   {
    "classe": "warn",
@@ -127,27 +122,27 @@
    "quiz": null,
    "giorni": [
     {
-     "data": "2026-12-07",
+     "data": "2026-12-14",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-08",
+     "data": "2026-12-15",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-09",
+     "data": "2026-12-16",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-10",
+     "data": "2026-12-17",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-11",
+     "data": "2026-12-18",
      "lezione": null,
      "revisione": false
     }
@@ -169,27 +164,27 @@
    "quiz": null,
    "giorni": [
     {
-     "data": "2026-12-07",
-     "lezione": null,
+     "data": "2026-12-14",
+     "lezione": "prevista",
      "revisione": false
     },
     {
-     "data": "2026-12-08",
-     "lezione": null,
+     "data": "2026-12-15",
+     "lezione": "prevista",
      "revisione": false
     },
     {
-     "data": "2026-12-09",
-     "lezione": null,
+     "data": "2026-12-16",
+     "lezione": "prevista",
      "revisione": false
     },
     {
-     "data": "2026-12-10",
-     "lezione": null,
-     "revisione": false
+     "data": "2026-12-17",
+     "lezione": "prevista",
+     "revisione": true
     },
     {
-     "data": "2026-12-11",
+     "data": "2026-12-18",
      "lezione": null,
      "revisione": false
     }
@@ -211,27 +206,27 @@
    "quiz": 162,
    "giorni": [
     {
-     "data": "2026-12-07",
+     "data": "2026-12-14",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-08",
+     "data": "2026-12-15",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-09",
+     "data": "2026-12-16",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-10",
+     "data": "2026-12-17",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-11",
+     "data": "2026-12-18",
      "lezione": null,
      "revisione": false
     }
@@ -253,29 +248,29 @@
    "quiz": 13,
    "giorni": [
     {
-     "data": "2026-12-07",
+     "data": "2026-12-14",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-08",
+     "data": "2026-12-15",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-09",
-     "lezione": null,
+     "data": "2026-12-16",
+     "lezione": "prevista",
      "revisione": false
     },
     {
-     "data": "2026-12-10",
-     "lezione": null,
+     "data": "2026-12-17",
+     "lezione": "prevista",
      "revisione": false
     },
     {
-     "data": "2026-12-11",
-     "lezione": null,
-     "revisione": false
+     "data": "2026-12-18",
+     "lezione": "prevista",
+     "revisione": true
     }
    ],
    "revisione": "venerdì 18 dic, se c'è lezione"
@@ -295,27 +290,27 @@
    "quiz": null,
    "giorni": [
     {
-     "data": "2026-12-07",
+     "data": "2026-12-14",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-08",
+     "data": "2026-12-15",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-09",
+     "data": "2026-12-16",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-10",
+     "data": "2026-12-17",
      "lezione": null,
      "revisione": false
     },
     {
-     "data": "2026-12-11",
+     "data": "2026-12-18",
      "lezione": null,
      "revisione": false
     }
