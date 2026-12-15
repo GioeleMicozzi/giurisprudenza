@@ -1,11 +1,7 @@
 {
- "aggiornato": "14/12/2026 23:51",
+ "aggiornato": "15/12/2026 23:49",
  "routine": "turno occupato",
  "esami": [
-  {
-   "data": "2026-12-14",
-   "materia": "Diritto del lavoro"
-  },
   {
    "data": "2026-12-15",
    "materia": "Diritto del lavoro"
@@ -31,27 +27,27 @@
   {
    "classe": "err",
    "titolo": "Inglese: esame giovedì 17 dic",
-   "sotto": "tra 3 giorni"
+   "sotto": "tra 2 giorni"
   },
   {
    "classe": "err",
-   "titolo": "Diritto del lavoro: esame lunedì 14 dic",
+   "titolo": "Diritto del lavoro: esame martedì 15 dic",
    "sotto": "tra 0 giorni"
   },
   {
    "classe": "err",
    "titolo": "Fondamenti dell'argomentazione normativa: esame mercoledì 16 dic",
-   "sotto": "tra 2 giorni"
+   "sotto": "tra 1 giorni"
   },
   {
    "classe": "err",
    "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 12 ore"
+   "sotto": "Nessun giro da 36 ore"
   },
   {
    "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 12 ore"
+   "sotto": "Nessun giro da 36 ore"
   },
   {
    "classe": "err",
@@ -66,7 +62,7 @@
   {
    "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 12 ore"
+   "sotto": "Nessun giro da 36 ore"
   },
   {
    "classe": "warn",
@@ -160,7 +156,7 @@
    "ultima": "2026-12-02",
    "da_lavorare": 1,
    "moodle": 0,
-   "esame": "2026-12-14",
+   "esame": "2026-12-15",
    "pdf_pagine": 53,
    "norme": [
     107,
@@ -170,7 +166,7 @@
    "giorni": [
     {
      "data": "2026-12-14",
-     "lezione": "prevista",
+     "lezione": null,
      "revisione": false
     },
     {
