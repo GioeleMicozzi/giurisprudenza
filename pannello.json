@@ -1,5 +1,5 @@
 {
- "aggiornato": "16/12/2026 19:26",
+ "aggiornato": "16/12/2026 19:46",
  "routine": "turno occupato",
  "esami": [
   {
@@ -33,7 +33,7 @@
   {
    "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 12 ore"
+   "sotto": "Nessun giro da 13 ore"
   },
   {
    "classe": "err",
