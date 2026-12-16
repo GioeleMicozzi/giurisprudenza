@@ -1,5 +1,5 @@
 {
- "aggiornato": "16/12/2026 21:57",
+ "aggiornato": "16/12/2026 22:07",
  "routine": "turno occupato",
  "esami": [
   {
@@ -39,11 +39,6 @@
    "classe": "err",
    "titolo": "Trascrizioni con AI Studio",
    "sotto": "Non è caricato"
-  },
-  {
-   "classe": "err",
-   "titolo": "Accesso a NotebookLM",
-   "sotto": "Ultimo giro finito con errore (codice 2)"
   },
   {
    "classe": "warn",
@@ -99,7 +94,7 @@
    "da_lavorare": 0,
    "moodle": 0,
    "esame": "2026-12-17",
-   "pdf_pagine": null,
+   "pdf_pagine": 34,
    "norme": null,
    "quiz": null,
    "giorni": [
