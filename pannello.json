@@ -1,5 +1,5 @@
 {
- "aggiornato": "16/12/2026 19:05",
+ "aggiornato": "16/12/2026 19:15",
  "routine": "turno occupato",
  "esami": [
   {
@@ -29,11 +29,6 @@
    "classe": "err",
    "titolo": "Fondamenti dell'argomentazione normativa: esame mercoledì 16 dic",
    "sotto": "tra 0 giorni"
-  },
-  {
-   "classe": "err",
-   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 55 ore"
   },
   {
    "classe": "err",
@@ -104,7 +99,7 @@
    "da_lavorare": 0,
    "moodle": 0,
    "esame": "2026-12-17",
-   "pdf_pagine": 34,
+   "pdf_pagine": null,
    "norme": null,
    "quiz": null,
    "giorni": [
@@ -143,7 +138,7 @@
    "da_lavorare": 1,
    "moodle": 0,
    "esame": null,
-   "pdf_pagine": 53,
+   "pdf_pagine": null,
    "norme": [
     107,
     162
@@ -185,7 +180,7 @@
    "da_lavorare": 0,
    "moodle": 0,
    "esame": "2026-12-16",
-   "pdf_pagine": 46,
+   "pdf_pagine": null,
    "norme": [
     8,
     10
@@ -227,7 +222,7 @@
    "da_lavorare": 1,
    "moodle": 1,
    "esame": "2027-01-19",
-   "pdf_pagine": 48,
+   "pdf_pagine": null,
    "norme": [
     28,
     35
@@ -269,7 +264,7 @@
    "da_lavorare": 0,
    "moodle": 0,
    "esame": "2027-01-18",
-   "pdf_pagine": 36,
+   "pdf_pagine": null,
    "norme": [
     187,
     280
