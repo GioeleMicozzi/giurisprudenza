@@ -1,5 +1,5 @@
 {
- "aggiornato": "16/12/2026 19:15",
+ "aggiornato": "16/12/2026 19:26",
  "routine": "turno occupato",
  "esami": [
   {
@@ -39,11 +39,6 @@
    "classe": "err",
    "titolo": "Trascrizioni con AI Studio",
    "sotto": "Non è caricato"
-  },
-  {
-   "classe": "err",
-   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 55 ore"
   },
   {
    "classe": "warn",
