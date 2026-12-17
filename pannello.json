@@ -1,11 +1,7 @@
 {
- "aggiornato": "16/12/2026 22:07",
+ "aggiornato": "17/12/2026 02:14",
  "routine": "turno occupato",
  "esami": [
-  {
-   "data": "2026-12-16",
-   "materia": "Fondamenti dell'argomentazione normativa"
-  },
   {
    "data": "2026-12-17",
    "materia": "Inglese"
@@ -23,22 +19,22 @@
   {
    "classe": "err",
    "titolo": "Inglese: esame giovedì 17 dic",
-   "sotto": "tra 1 giorni"
-  },
-  {
-   "classe": "err",
-   "titolo": "Fondamenti dell'argomentazione normativa: esame mercoledì 16 dic",
    "sotto": "tra 0 giorni"
   },
   {
    "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Ultimo giro finito con errore (codice 1)"
+   "sotto": "Nessun giro da 5 ore"
   },
   {
    "classe": "err",
    "titolo": "Trascrizioni con AI Studio",
    "sotto": "Non è caricato"
+  },
+  {
+   "classe": "err",
+   "titolo": "Accesso a NotebookLM",
+   "sotto": "Ultimo giro finito con errore (codice 2)"
   },
   {
    "classe": "warn",
@@ -152,7 +148,7 @@
     },
     {
      "data": "2026-12-16",
-     "lezione": "prevista",
+     "lezione": null,
      "revisione": false
     },
     {
@@ -166,7 +162,7 @@
      "revisione": false
     }
    ],
-   "revisione": "giovedì 17 dic, se c'è lezione"
+   "revisione": "oggi, se c'è lezione"
   },
   {
    "nome": "Fondamenti dell'argomentazione normativa",
@@ -174,7 +170,7 @@
    "ultima": "2026-11-27",
    "da_lavorare": 0,
    "moodle": 0,
-   "esame": "2026-12-16",
+   "esame": null,
    "pdf_pagine": null,
    "norme": [
     8,
@@ -236,7 +232,7 @@
     },
     {
      "data": "2026-12-16",
-     "lezione": "prevista",
+     "lezione": null,
      "revisione": false
     },
     {
