@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inglese: percorso per l'esame</title>
+<meta name="claude:search" content="Percorso di studio per lo scritto di inglese giuridico: regole brevi ed esercizi graduati su passivo, modali, conditionals e reported speech, schede illustrate dei reati, gap fill, word formation e simulazioni d'esame a tempo con correzione. Tiene il conto di ciò che si sa e ripropone gli errori, come un corso a tappe con flashcard e quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eef0);--mute:light-dark(#5b6470,#9aa7ad);--line:light-dark(#dfe3e6,#24323a);--soft:light-dark(#f3f6f6,#131e22);--teal:light-dark(#0b5d63,#3fb6bd);--band:#0b5d63;--bandink:#f4fbfb;--ko:light-dark(#c2410c,#fb8a4c);--okbg:light-dark(#e6f3f3,#10302f);--kobg:light-dark(#fdeee6,#3a1f12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;line-height:1.1;margin:0 0 .4em}
+h1{font-size:clamp(30px,6vw,46px)}h2{font-size:clamp(24px,4.5vw,32px)}h3{font-size:20px}
+a{color:var(--teal)}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+header{background:var(--band);color:var(--bandink);padding:22px 0 26px}
+header a{color:var(--bandink)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end}
+.big{font:700 clamp(44px,9vw,72px)/1 "Libre Caslon Text",serif}
+.sub{opacity:.85;font-size:15px}
+.meter{display:flex;height:12px;border-radius:6px;overflow:hidden;background:rgba(255,255,255,.18);margin-top:14px}
+.meter i{display:block;height:100%}
+.bar{display:flex;height:10px;border-radius:5px;overflow:hidden;background:var(--line)}
+.bar i{display:block;height:100%}
+.s-ok{background:var(--teal)}.s-ko{background:var(--ko)}
+header .s-ok{background:#9fe0e3}header .s-ko{background:#ffb48a}
+main{padding:20px 0 60px}
+button,.btn{font:600 16px Inter,sans-serif;min-height:44px;padding:10px 18px;border-radius:10px;border:1.5px solid var(--teal);background:var(--teal);color:var(--bg);cursor:pointer}
+button.ghost{background:transparent;color:var(--teal)}
+button.warn{border-color:var(--ko);background:transparent;color:var(--ko)}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--ko);outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.grp{margin:26px 0 8px;font:600 14px Inter;color:var(--mute)}
+.step{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.step b{font-size:17px}.step small{color:var(--mute);display:block}
+.step .n{font-size:13px;color:var(--mute);margin-top:4px}
+.panel{background:var(--soft);border-radius:14px;padding:18px}
+.theory{overflow-x:auto}.theory table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+.theory th,.theory td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+.theory th{font-weight:600;color:var(--mute);font-size:13px}
+.ex{border-left:4px solid var(--teal);padding:6px 12px;margin:8px 0;background:var(--soft);border-radius:0 8px 8px 0}
+.ex div:last-child{font-weight:600;color:var(--teal)}
+.card{border:1.5px solid var(--line);border-radius:16px;padding:20px;margin-top:14px}
+.q{font:400 21px/1.4 "Libre Caslon Text",serif;margin:8px 0 14px}
+.lv{font-size:13px;color:var(--mute)}
+textarea,input[type=text]{width:100%;font:16px Inter,sans-serif;padding:12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+textarea{min-height:84px;resize:vertical}
+.inl{display:inline-block;width:12em;max-width:100%;padding:6px 8px;margin:2px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.chip{font:500 15px Inter;min-height:40px;padding:6px 12px;border-radius:20px;border:1px solid var(--line);background:var(--soft);color:var(--ink)}
+.fb{margin-top:14px;padding:14px;border-radius:12px}
+.fb.ok{background:var(--okbg)}.fb.ko{background:var(--kobg)}
+.fb .model{font-weight:600}
+.opts{display:grid;gap:8px}
+.opts button{text-align:left;background:var(--soft);color:var(--ink);border-color:var(--line)}
+.opts button.right{border-color:var(--teal);background:var(--okbg)}.opts button.wrong{border-color:var(--ko);background:var(--kobg)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.cc{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg)}
+.cc img{width:100%;aspect-ratio:1;object-fit:cover;background:#fff;display:block}
+.cc div{padding:10px 12px;font-size:14px}
+.cc b{font-size:16px}.cc .trucco b{font-size:inherit}.cc .trucco{padding:8px 10px;font-size:13px}
+.hint{display:block;font-family:ui-monospace,Menlo,monospace;font-size:13px;color:var(--mute);letter-spacing:.04em;margin-top:2px}.hintw{font-family:ui-monospace,Menlo,monospace;font-size:22px;letter-spacing:.08em;margin:6px 0 10px}.passo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.trucco{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--soft);font-size:14px}.trucco:before{content:"Per ricordarla: ";font-weight:600}audio{width:100%;margin-top:10px}
+.tq{display:grid;grid-template-columns:160px minmax(0,1fr);gap:16px;align-items:start}
+.tq img{width:160px;border-radius:12px;background:#fff}
+.f3{display:grid;gap:8px}
+.f3 label{font-size:13px;color:var(--mute)}
+.cnt{font-size:14px;color:var(--mute)}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:10px;background:var(--soft);color:var(--mute)}
+.simq{padding:12px 0;border-bottom:1px solid var(--line)}
+.simq .p{margin-bottom:6px}
+.res{font-size:14px;margin-top:6px}
+.res .model{font-weight:600;color:var(--teal)}
+.okt{color:var(--teal);font-weight:600}.kot{color:var(--ko);font-weight:600}
+.timer{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);z-index:2;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.weak li{margin:4px 0}
+.ai{white-space:pre-wrap;font-size:15px;margin-top:8px}
+@media(max-width:600px){.step{grid-template-columns:minmax(0,1fr) 90px}.tq{grid-template-columns:minmax(0,1fr)}.tq img{width:140px}.theory table{font-size:13px}}
+@media(prefers-reduced-motion:no-preference){.meter i,.bar i{transition:width .4s}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top">
+    <div><a href="#" style="text-decoration:none"><h1>Inglese, il percorso</h1></a>
+      <div class="sub" id="countdown">Scritto di inglese giuridico · 30 domande · 60 minuti</div></div>
+    <div style="text-align:right"><div class="big" id="pct">0%</div><div class="sub">del programma saputo</div></div>
+  </div>
+  <div class="meter" id="meter"></div>
+  <div class="sub" id="legend" style="margin-top:6px"></div>
+</div></header>
+<main class="wrap" id="app"><p>Carico il percorso…</p></main>
+<script src="dati.js"></script><script src="trucchi.js"></script><script src="audio.js"></script>
+<script>
+{
+const P = window.PERCORSO || [];
+const ESAME = new Date(2026, 11, 17);
+const KEY = "inglese-percorso-v1";
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+/* ── stato ── */
+let S = { items: {}, sims: [], seen: {} };
+try { const x = JSON.parse(localStorage.getItem(KEY)); if (x && x.items) S = Object.assign(S, x); } catch (e) {}
+let dbRef = null, saving = false, again = false, saveT = null, where = "su questo dispositivo";
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+  clearTimeout(saveT); saveT = setTimeout(push, 1200);
+}
+async function push() {
+  if (!dbRef) return;
+  if (saving) { again = true; return; }
+  saving = true;
+  try { await dbRef.set(JSON.parse(JSON.stringify(S))); where = "sul tuo account (telefono e Mac)"; } catch (e) {}
+  saving = false; if (again) { again = false; push(); }
+}
+function merge(r) {
+  if (!r || !r.items) return;
+  for (const [k, v] of Object.entries(r.items)) { const m = S.items[k]; if (!m || (v.t || 0) > (m.t || 0)) S.items[k] = v; }
+  const seen = new Set(S.sims.map(x => x.id + x.d));
+  for (const x of r.sims || []) if (!seen.has(x.id + x.d)) S.sims.push(x);
+  Object.assign(S.seen, r.seen || {});
+}
+(async () => {
+  try {
+    const db = await window.claude?.use?.("db"); const user = await window.claude?.use?.("user");
+    if (!db || !user) return;
+    const id = await user.id(); if (!id) return;
+    dbRef = db.doc("data/users/" + id + "/percorso");
+    const snap = await Promise.race([dbRef.get(), new Promise((_, r) => setTimeout(() => r(0), 10000))]);
+    if (snap && snap.exists) merge(snap.data());
+    where = "sul tuo account (telefono e Mac)";
+    save(); route();
+  } catch (e) {}
+})();
+
+/* ── indice degli esercizi ── */
+const IDX = {};
+for (const st of P) {
+  for (const e of st.esercizi || []) IDX[e.id] = { st, t: st.tipo, e };
+  if (st.tipo === "terne") st.gruppi.forEach(([g, list]) => list.forEach(r => IDX["t:" + r[0]] = { st, t: "terne", e: { id: "t:" + r[0], r, g } }));
+  if (st.tipo === "pp") st.verbi.forEach(v => IDX["v:" + v[0]] = { st, t: "pp", e: { id: "v:" + v[0], v } });
+}
+const hintOf = w => w.split("|")[0].split(" ").map(p => p[0] + " " + "_ ".repeat(p.length - 1)).join("  ").trim();
+const PASSI = {};
+for (const st of P) {
+  if (st.tipo === "terne") {
+    const all = st.gruppi.flatMap(([g, l]) => l.map(r => ({ r, g }))), tutti = all.map(o => o.r[0]);
+    PASSI[st.id] = st.gruppi.map(([g, l]) => ({ nome: g, k1: [], k2: [], k3: l.map(r => "t:" + r[0]) }));
+    all.forEach(({ r, g }) => {
+      const stessi = all.filter(o => o.g === g && o.r[0] !== r[0]).map(o => o.r[0]);
+      const opz = () => { const s = shuffle(stessi.slice()).slice(0, 2); return shuffle(tutti.filter(x => x !== r[0] && !s.includes(x))).slice(0, 3 - s.length).concat(s, r[0]); };
+      const k1 = "k1:" + st.id + ":" + r[0], k2 = "k2:" + st.id + ":" + r[0];
+      IDX[k1] = { st, t: "mc", e: { id: k1, q: r[3], img: r[4], lv: "Che reato è?", a: r[0], opz, w: `${r[0]} · ${r[1].split("|").join(" / ")} · to ${r[2].split("|").join(" / to ")}` } };
+      IDX[k2] = { st, t: "terne", e: { id: k2, r, g, aiuto: true } };
+      const t = PASSI[st.id].find(x => x.nome === g); t.k1.push(k1); t.k2.push(k2);
+    });
+  }
+  if (st.parole) {
+    PASSI[st.id] = st.temi.map(nome => ({ nome, k1: [], k2: [], k3: [] }));
+    st.parole.forEach(([en, it, ex, tema]) => {
+      const a = en.split("|")[0], k1 = "k1:" + st.id + ":" + a, k2 = "k2:" + st.id + ":" + a, w = "Esempio: " + ex.replace("___", a);
+      const vicini = st.parole.filter(p => p[3] === tema && p[0] !== en).map(p => p[0].split("|")[0]), altri = st.parole.filter(p => p[3] !== tema).map(p => p[0].split("|")[0]);
+      const opz = () => { const s = shuffle(vicini).slice(0, 2); return shuffle(altri).slice(0, 3 - s.length).concat(s, a); };
+      IDX[k1] = { st, t: "mc", e: { id: k1, q: it, lv: "Che parola inglese è?", a, opz, w } };
+      IDX[k2] = { st, t: "hint", e: { id: k2, q: it, a: en.split("|"), w } };
+      const t = PASSI[st.id].find(x => x.nome === tema); t.k1.push(k1); t.k2.push(k2);
+    });
+    const stem = w => w.split("|")[0].replace(/e$/, "");
+    for (const e of st.esercizi) {
+      const ans = (Array.isArray(e.a) ? e.a[0] : e.a).toLowerCase();
+      const p = st.parole.filter(p => ans.startsWith(stem(p[0]))).sort((x, y) => stem(y[0]).length - stem(x[0]).length)[0];
+      (PASSI[st.id].find(x => p && x.nome === p[3]) || PASSI[st.id].at(-1)).k3.push(e.id);
+    }
+  }
+}
+const SIM = P.find(s => s.id === "sim");
+const SEZ = [["passivo", "Passive", "Riscrivi al passivo."], ["condizionali", "Conditionals", "Riscrivi con if."], ["modali", "Modals", "Riscrivi con un modale."], ["reported", "Reported speech", "Riscrivi in reported speech."]];
+function simItem(pr, sez, i) {
+  const x = pr[sez][i];
+  if (!x.includes("|")) return IDX[x].e;
+  const k = x.indexOf("|");
+  return { id: "s:" + pr.id + ":" + sez + ":" + i, q: x.slice(0, k), a: x.slice(k + 1).split("||"), w: "Prova «" + pr.nome + "»." };
+}
+for (const pr of SIM.prove) {
+  for (const [sez] of SEZ) pr[sez].forEach((_, i) => { const e = simItem(pr, sez, i); if (!IDX[e.id]) IDX[e.id] = { st: SIM, t: "tr", e }; });
+  pr.gap.forEach((g, i) => IDX["s:" + pr.id + ":g:" + i] = { st: SIM, t: "gap", e: { id: "s:" + pr.id + ":g:" + i, q: g[0], a: g[1], lista: pr.lista } });
+  pr.wf.forEach((g, i) => IDX["s:" + pr.id + ":w:" + i] = { st: SIM, t: "wf", e: { id: "s:" + pr.id + ":w:" + i, q: g[0], base: g[1], a: g[2] } });
+}
+function stepIds(st) {
+  if (st.tipo === "terne") return st.gruppi.flatMap(([, l]) => l.map(r => "t:" + r[0]));
+  if (st.tipo === "pp") return st.verbi.map(v => "v:" + v[0]);
+  if (st.tipo === "sim") return Object.keys(IDX).filter(k => k.startsWith("s:"));
+  return (st.esercizi || []).map(e => e.id);
+}
+const stato = id => { const r = S.items[id]; return !r ? "nuovo" : r.b >= 2 ? "saputo" : "rivedere"; };
+function record(id, ok) {
+  const r = S.items[id];
+  const prev = r ? { ...r } : null;
+  if (!r) S.items[id] = { b: ok ? 2 : 0, ok: ok ? 1 : 0, ko: ok ? 0 : 1, t: Date.now() };
+  else { r.b = ok ? 2 : 0; ok ? r.ok++ : r.ko++; r.t = Date.now(); }
+  save(); return prev;
+}
+function undo(id, prev) { if (prev) S.items[id] = prev; else delete S.items[id]; }
+function conta(ids) { const c = { saputo: 0, rivedere: 0, nuovo: 0 }; ids.forEach(i => c[stato(i)]++); return c; }
+const bar = (c, n) => `<div class="bar"><i class="s-ok" style="width:${100 * c.saputo / n}%"></i><i class="s-ko" style="width:${100 * c.rivedere / n}%"></i></div>`;
+
+/* ── confronto delle risposte ── */
+function expand(p) {
+  const m = p.match(/\[([^\]]*)\]|\{([^}]*)\}/);
+  if (!m) return [p];
+  const pre = p.slice(0, m.index), post = p.slice(m.index + m[0].length);
+  const opts = m[1] !== undefined ? [m[1], ""] : m[2].split("|");
+  return opts.flatMap(o => expand(pre + o + post));
+}
+const variants = a => (Array.isArray(a) ? a : [a]).flatMap(x => x.split("||")).flatMap(expand);
+const show = a => (Array.isArray(a) ? a : [a]).flatMap(x => x.split("||"))[0].replace(/\[([^\]]*)\]/g, "($1)").replace(/\{([^}]*)\}/g, (_, x) => x.split("|").join(" / "));
+function base(s) {
+  return " " + s.toLowerCase().replace(/[’‘`´]/g, "'").replace(/[“”"«»]/g, " ")
+    .replace(/\bwon't\b/g, "will not").replace(/\bcan't\b/g, "can not").replace(/\bcannot\b/g, "can not").replace(/\bshan't\b/g, "shall not")
+    .replace(/n't\b/g, " not").replace(/'ll\b/g, " will").replace(/'re\b/g, " are").replace(/'ve\b/g, " have").replace(/\bi'm\b/g, "i am")
+    .replace(/defense/g, "defence").replace(/authoris/g, "authoriz").replace(/licence/g, "license").replace(/vandalis/g, "vandaliz")
+    .replace(/-/g, " ").replace(/[.,;:!?()]/g, " ").replace(/\bthat\b/g, " ").replace(/\s+/g, " ") + " ";
+}
+function forms(s) {
+  let out = [base(s)];
+  if (/'d\b/.test(out[0])) out = out.flatMap(x => [x.replace(/'d\b/g, " would"), x.replace(/'d\b/g, " had")]);
+  if (/\b(he|she|it|there|what|who)'s\b/.test(out[0])) out = out.flatMap(x => [x.replace(/\b(he|she|it|there|what|who)'s\b/g, "$1 is"), x.replace(/\b(he|she|it|there|what|who)'s\b/g, "$1 has")]);
+  return out.map(x => x.replace(/\s+/g, " ").trim());
+}
+function match(user, a) {
+  const u = forms(user); const vs = variants(a).flatMap(forms);
+  return u.some(x => vs.includes(x));
+}
+function lev(a, b) { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j; for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; }
+const near = (u, a) => variants(a).some(v => lev(base(u).trim(), base(v).trim()) === 1);
+const vnorm = s => base(s).trim().replace(/^to /, "");
+const terna = (u, alts) => alts.split("|").some(a => vnorm(u) === vnorm(a));
+
+/* ── Claude come correttore (facoltativo) ── */
+let sampleP = window.claude?.use?.("sample") || Promise.resolve(null);
+async function chiedi(e, risposta, out) {
+  const sample = await sampleP; if (!sample) { out.textContent = "Il correttore non è disponibile in questa vista."; return; }
+  out.textContent = "Chiedo…";
+  const prompt = `Sei il correttore dello scritto di inglese giuridico (livello B1) di un corso universitario italiano. Esercizio: ${e.consegna || "trasforma la frase senza cambiarne il senso"}.\nFrase: ${e.q}\nRisposta modello: ${show(e.a)}\nRisposta dello studente: ${risposta}\nRegole del corso: passivo allo stesso tempo dell'attiva; conditionals zero, first, second (non il third); modali can't/might/must/should/mustn't/don't have to; reported speech con un passo indietro dei tempi.\nDì in italiano, in 2-4 frasi: se la risposta dello studente sarebbe accettata all'esame (comincia con «Giusta» o «Sbagliata»), e qual è l'errore. Niente preamboli.`;
+  try { const r = await sample(prompt, { modelTier: "quick", onText: ({ text }) => out.textContent = text }); out.textContent = r.text; }
+  catch (err) { out.textContent = err && err.code === "rate_limited" ? "Troppe richieste: riprova fra poco." : "Il correttore non ha risposto."; }
+}
+
+/* ── intestazione ── */
+const ALL = [...new Set(P.filter(s => s.tipo !== "info" && s.tipo !== "sim").flatMap(stepIds))];
+function head() {
+  const c = conta(ALL), n = ALL.length;
+  $("#pct").textContent = Math.round(100 * c.saputo / n) + "%";
+  $("#meter").innerHTML = `<i class="s-ok" style="width:${100 * c.saputo / n}%"></i><i class="s-ko" style="width:${100 * c.rivedere / n}%"></i>`;
+  $("#legend").textContent = `${c.saputo} saputi · ${c.rivedere} da rivedere · ${c.nuovo} ancora da fare · salvato ${where}`;
+  const oggi = new Date(); oggi.setHours(0, 0, 0, 0);
+  const g = Math.round((ESAME - oggi) / 864e5);
+  $("#countdown").textContent = g > 1 ? `Esame fra ${g} giorni, 17 dicembre · 30 domande · 60 minuti` : g === 1 ? "Esame domani, 17 dicembre · 30 domande · 60 minuti" : g === 0 ? "Esame oggi · 30 domande · 60 minuti" : "Scritto di inglese giuridico · prossimo appello 8-12 febbraio";
+}
+
+/* ── home ── */
+function home() {
+  const deboli = Object.keys(S.items).filter(k => IDX[k] && stato(k) === "rivedere");
+  let html = `<div class="panel"><h2>Da dove riparti</h2><p>Fai le tappe in ordine. Quello che sbagli torna nel ripasso finché non lo fai giusto.</p><div class="row">`;
+  const next = P.find(s => s.tipo !== "info" && s.tipo !== "sim" && conta(stepIds(s)).saputo < stepIds(s).length);
+  if (next) html += `<a class="btn" href="#${next.id}" style="text-decoration:none">Continua: ${esc(next.titolo)}</a>`;
+  html += `<button class="ghost" id="goWeak" ${deboli.length ? "" : "disabled"}>Ripasso dei punti deboli (${deboli.length})</button><button class="ghost" id="inst" hidden>Installa come app sul Mac</button></div></div>`;
+  let g = "";
+  P.forEach((s, i) => {
+    if (s.gruppo !== g) { g = s.gruppo; html += `<div class="grp">${esc(g)}</div>`; }
+    const ids = stepIds(s);
+    let right = "", n = "";
+    if (s.tipo === "info") right = `<span class="tag">${S.seen[s.id] ? "letto" : "da leggere"}</span>`;
+    else if (s.tipo === "sim") { const best = Math.max(-1, ...S.sims.map(x => Math.round(30 * x.p / x.n))); right = `<span class="tag">${best >= 0 ? "migliore: " + best + "/30" : "nessuna fatta"}</span>`; n = `${S.sims.length} prove fatte`; }
+    else { const c = conta(ids); right = bar(c, ids.length); n = `${c.saputo} saputi · ${c.rivedere} da rivedere · ${c.nuovo} nuovi su ${ids.length}`; }
+    html += `<a class="step" href="#${s.id}"><div><b>${i}. ${esc(s.titolo)}</b><small>circa ${s.minuti} minuti</small>${n ? `<div class="n">${n}</div>` : ""}</div><div>${right}</div></a>`;
+  });
+  const peggiori = Object.entries(S.items).filter(([k, v]) => IDX[k] && v.ko).sort((a, b) => b[1].ko - a[1].ko).slice(0, 8);
+  if (peggiori.length) html += `<div class="grp">Cosa sbagli di più</div><ul class="weak">${peggiori.map(([k, v]) => `<li>${esc(etichetta(k))} <span class="tag">${v.ko} errori · ${stato(k)}</span></li>`).join("")}</ul>`;
+  $("#app").innerHTML = html;
+  $("#goWeak").onclick = () => { location.hash = "deboli"; };
+  (async () => {
+    try {
+      const d = await window.claude?.use?.("desktop"); const b = $("#inst");
+      if (!d?.install || !b) return;
+      const st = await d.install.state();
+      if (st === "available") { b.hidden = false; b.onclick = () => d.install.request().catch(() => {}); }
+      else if (st === "installed" && d.install.open) { b.hidden = false; b.textContent = "Apri l'app sul Mac"; b.onclick = () => d.install.open(); }
+    } catch (e) {}
+  })();
+}
+function etichetta(k) { const x = IDX[k]; if (!x) return k; if (x.t === "terne") return x.e.r[0] + " / " + x.e.r[1] + " / " + x.e.r[2].split("|")[0]; if (x.t === "pp") return x.e.v.join(" – "); return x.e.q; }
+
+/* ── tappa ── */
+let sess = null;
+function teoria(s) {
+  let h = `<div class="theory">${s.teoria}</div>`;
+  if (s.esempi) h += `<h3 style="margin-top:16px">Esempi d'esame</h3>` + s.esempi.map(([a, b]) => `<div class="ex"><div>${esc(a)}</div><div>${esc(b)}</div></div>`).join("");
+  return h;
+}
+function tappa(s, vista) {
+  S.seen[s.id] = true; save();
+  const ids = stepIds(s), c = conta(ids);
+  let h = `<p><a href="#">← Tutte le tappe</a></p><h2>${esc(s.titolo)}</h2>`;
+  if (s.tipo === "info") { h += teoria(s) + `<p><a class="btn" href="#passivo" style="text-decoration:none">Comincia dal passivo</a></p>`; $("#app").innerHTML = h; return; }
+  if (s.tipo === "sim") return simHome(s);
+  h += `<div class="cnt">${c.saputo} saputi · ${c.rivedere} da rivedere · ${c.nuovo} nuovi</div>${bar(c, ids.length)}`;
+  if (s.tipo === "terne") return terneHome(s, h);
+  if (PASSI[s.id]) { h += passiCard(s) + `<div id="sess"></div><div class="panel" style="margin-top:14px">${teoria(s)}</div>`; $("#app").innerHTML = h; passiBind(s); return; }
+  const lettura = vista === "regola" || (vista !== "esercizi" && c.saputo + c.rivedere === 0);
+  if (lettura) {
+    h += `<div class="panel" style="margin-top:14px">${teoria(s)}</div><div class="row" style="margin-top:14px"><button id="go">Agli esercizi</button></div>`;
+    $("#app").innerHTML = h; $("#go").onclick = () => avvia(s.id, ids, "esercizi"); return;
+  }
+  h += `<div class="row" style="margin-top:10px"><button class="ghost" id="rg">Rileggi la regola</button><button class="ghost" id="all">Rifai tutti</button></div><div id="sess"></div>`;
+  $("#app").innerHTML = h;
+  $("#rg").onclick = () => tappa(s, "regola");
+  $("#all").onclick = () => avvia(s.id, ids, "tutti", true);
+  avvia(s.id, ids, "esercizi", true);
+}
+function avvia(nome, ids, modo, inPlace) {
+  let coda = modo === "tutti" ? ids.slice() : ids.filter(i => stato(i) !== "saputo");
+  const liv = i => IDX[i].e.liv || 1;
+  coda = modo === "deboli" ? shuffle(coda) : coda.sort((a, b) => liv(a) - liv(b));
+  sess = { nome, coda, fatti: 0, giusti: 0, tot: coda.length };
+  if (!inPlace && nome !== "deboli") { const s = P.find(x => x.id === nome); tappa(s, "esercizi"); return; }
+  domanda();
+}
+function fine() {
+  const box = $("#sess");
+  box.innerHTML = `<div class="card"><h3>${sess.tot ? "Fatto" : "Qui sai già tutto"}</h3><p>${sess.tot ? `${sess.giusti} giuste su ${sess.fatti} risposte.` : "Puoi rifare tutti gli esercizi o passare alla tappa dopo."}</p><div class="row"><button id="bk">Torna alla tappa</button><a class="btn ghost" href="#" style="text-decoration:none">Tutte le tappe</a></div></div>`;
+  head();
+  $("#bk").onclick = () => route();
+}
+function domanda() {
+  const box = $("#sess"); if (!box) return;
+  if (!sess.coda.length) return fine();
+  const id = sess.coda[0], x = IDX[id], e = x.e;
+  const resto = sess.coda.length;
+  let h = `<div class="card"><div class="row" style="justify-content:space-between"><span class="lv">${x.st.titolo}${e.liv ? " · livello " + e.liv : ""}</span><span class="lv">ne restano ${resto}</span></div>`;
+  if (x.t === "tr") h += `<div class="lv">${esc(x.st.consegna || "Trasforma la frase senza cambiarne il senso.")}</div><div class="q">${esc(e.q)}</div><textarea id="in" autocomplete="off" autocapitalize="sentences" spellcheck="false" placeholder="Scrivi tutta la frase"></textarea>`;
+  else if (x.t === "gap" || x.t === "wf") {
+    const parts = e.q.split("___");
+    h += `<div class="lv">${x.t === "wf" ? "Trasforma la parola fra parentesi." : "Completa con una parola della lista."}</div><div class="q">${esc(parts[0])}<input type="text" class="inl" id="in" autocomplete="off" autocapitalize="off" spellcheck="false">${esc(parts[1] || "")}${x.t === "wf" ? ` <b>(${esc(e.base)})</b>` : ""}</div>`;
+    if (x.t === "gap") {
+      let banca = e.banca || (e.lista ? e.lista.split(/\s*[–-]\s*/) : shuffle(x.st.banca.filter(b => b !== e.a)).slice(0, 7).concat(e.a));
+      h += `<div class="chips">${shuffle(banca).map(b => `<button class="chip" data-w="${esc(b)}">${esc(b)}</button>`).join("")}</div>`;
+    }
+  }
+  else if (x.t === "mc") {
+    const opts = `<div class="opts">${shuffle(e.o || e.opz()).map(o => `<button data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div>`;
+    const lv = e.lv ? `<div class="lv">${esc(e.lv)}</div>` : "";
+    h += e.img ? `<div class="tq"><img src="img/${esc(e.img)}.jpg" alt=""><div>${lv}<div class="q" style="margin-top:4px">${esc(e.q)}</div>${opts}</div></div>` : `${lv}<div class="q">${esc(e.q)}</div>${opts}`;
+  }
+  else if (x.t === "hint") h += `<div class="lv">Scrivi la parola inglese: hai la prima lettera e un trattino per ogni lettera.</div><div class="q">${esc(e.q)}</div><div class="hintw">${esc(hintOf(e.a[0]))}</div><input type="text" id="in" autocomplete="off" autocapitalize="off" spellcheck="false">`;
+  else if (x.t === "terne") h += `<div class="tq"><img src="img/${esc(e.r[4])}.jpg" alt=""><div><div class="q" style="margin-top:0">${esc(e.r[3])}</div><div class="f3">${["Reato", "Criminale", "Verbo"].map((l, i) => `<label>${l}${e.aiuto ? `<span class="hint">${esc(hintOf(e.r[i]))}</span>` : ""}<input type="text" id="t${i}" autocomplete="off" autocapitalize="off" spellcheck="false"></label>`).join("")}</div></div></div>`;
+  else if (x.t === "pp") h += `<div class="q">${esc(e.v[0])}</div><div class="f3"><label>Past simple<input type="text" id="t0" autocomplete="off" autocapitalize="off" spellcheck="false"></label><label>Participio passato<input type="text" id="t1" autocomplete="off" autocapitalize="off" spellcheck="false"></label></div>`;
+  if (x.t !== "mc") h += `<div class="row" style="margin-top:12px"><button id="chk">Controlla</button><button class="ghost" id="nonso">Non lo so</button></div>`;
+  h += `<div id="fb"></div></div>`;
+  box.innerHTML = h;
+  const first = box.querySelector("#in,#t0"); if (first) first.focus({ preventScroll: true });
+  box.querySelectorAll(".chip").forEach(b => b.onclick = () => { $("#in").value = b.dataset.w; });
+  box.querySelectorAll("input").forEach(i => i.addEventListener("keydown", ev => { if (ev.key === "Enter") { ev.preventDefault(); const c = $("#chk"); if (c && !c.disabled) c.click(); else $("#nx")?.click(); } }));
+  if (x.t === "mc") box.querySelectorAll(".opts button").forEach(b => b.onclick = () => {
+    const ok = b.dataset.o === e.a;
+    box.querySelectorAll(".opts button").forEach(o => { o.disabled = true; if (o.dataset.o === e.a) o.classList.add("right"); });
+    if (!ok) b.classList.add("wrong");
+    esito(id, ok, "");
+  });
+  const chk = $("#chk"); if (chk) chk.onclick = () => verifica(id, false);
+  const ns = $("#nonso"); if (ns) ns.onclick = () => verifica(id, true);
+}
+function verifica(id, arreso) {
+  const x = IDX[id], e = x.e; let ok = false, nota = "", tua = "";
+  if (x.t === "tr") { tua = $("#in").value.trim(); if (!tua && !arreso) return; ok = !arreso && match(tua, e.a); }
+  else if (x.t === "gap" || x.t === "wf" || x.t === "hint") { tua = $("#in").value.trim(); if (!tua && !arreso) return; ok = !arreso && match(tua, e.a); if (!ok && tua && near(tua, e.a)) nota = "Quasi: controlla l'ortografia, all'esame conta."; }
+  else if (x.t === "terne") {
+    const v = [0, 1, 2].map(i => $("#t" + i).value.trim()); if (!v.join("") && !arreso) return;
+    const r = [terna(v[0], e.r[0]), terna(v[1], e.r[1]), terna(v[2], e.r[2])];
+    ok = !arreso && r.every(Boolean);
+    [0, 1, 2].forEach(i => { const f = $("#t" + i); f.style.borderColor = r[i] ? "var(--teal)" : "var(--ko)"; });
+    tua = v.join(" / ");
+  } else if (x.t === "pp") {
+    const v = [0, 1].map(i => $("#t" + i).value.trim()); if (!v.join("") && !arreso) return;
+    const r = [terna(v[0], e.v[1]), terna(v[1], e.v[2])]; ok = !arreso && r.every(Boolean);
+    [0, 1].forEach(i => $("#t" + i).style.borderColor = r[i] ? "var(--teal)" : "var(--ko)");
+  }
+  $("#chk").disabled = true; $("#nonso").disabled = true;
+  esito(id, ok, nota, tua, arreso);
+}
+function modello(x) {
+  const e = x.e;
+  if (x.t === "terne") return `${e.r[0]} · ${e.r[1].split("|").join(" / ")} · to ${e.r[2].split("|").join(" / to ")}`;
+  if (x.t === "pp") return e.v.join(" – ");
+  if (x.t === "mc") return e.a;
+  if (x.t === "hint") return e.a.join(" / ");
+  return show(e.a);
+}
+function esito(id, ok, nota, tua, arreso) {
+  const x = IDX[id], e = x.e;
+  const prev = record(id, ok);
+  sess.fatti++; if (ok) sess.giusti++;
+  sess.coda.shift();
+  if (!ok) sess.coda.splice(Math.min(3, sess.coda.length), 0, id);
+  const fb = $("#fb");
+  const quanto = ok ? (prev ? "Ora è saputa." : "Saputa al primo colpo.") : "Torna fra qualche domanda: quando la fai giusta diventa saputa.";
+  let h = `<div class="fb ${ok ? "ok" : "ko"}"><div><b>${ok ? "Giusta." : arreso ? "Ecco la risposta." : "Non ancora."}</b> ${esc(nota)}</div><div class="lv" style="margin-top:4px">${quanto}</div>`;
+  if (!ok || x.t === "tr") h += `<div class="model">${esc(modello(x))}</div>`;
+  if (e.w) h += `<div style="margin-top:6px">${esc(e.w)}</div>`;
+  if (x.t === "terne" && e.r) h += `<div style="margin-top:6px">${esc(e.r[3])}</div>`;
+  const tk = trucco(x.t === "terne" ? e.r[0] : x.t === "hint" ? e.a[0] : x.t === "mc" && e.id.startsWith("k1:") ? e.a : null);
+  if (tk) h += tk;
+  h += `<div class="row" style="margin-top:12px"><button id="nx">Avanti</button>`;
+  if (!ok && !arreso && tua && (x.t === "tr" || x.t === "terne")) h += `<button class="ghost" id="era">Era giusta anche la mia</button>`;
+  if (!ok && !arreso && tua && x.t === "tr") h += `<button class="ghost" id="ai">Chiedi a Claude</button>`;
+  h += `</div><div class="ai" id="aiout"></div></div>`;
+  fb.innerHTML = h;
+  $("#nx").onclick = () => { head(); domanda(); };
+  $("#nx").focus({ preventScroll: true });
+  const era = $("#era"); if (era) era.onclick = () => { undo(id, prev); record(id, true); sess.giusti++; const k = sess.coda.indexOf(id); if (k >= 0) sess.coda.splice(k, 1); head(); domanda(); };
+  const ai = $("#ai"); if (ai) ai.onclick = () => { ai.disabled = true; chiedi({ ...e, consegna: x.st.consegna }, tua, $("#aiout")); };
+  fb.scrollIntoView({ block: "nearest" });
+  head();
+}
+
+/* ── lessico in tre passaggi ── */
+const TR = window.TRUCCHI || {}, AU = window.AUDIO || [];
+const trucco = k => k && TR[k] ? `<div class="trucco">${esc(TR[k]).replace(/\*([^*]+)\*/g, "<b>$1</b>")}</div>` : "";
+function passiCard(s) {
+  const T = s.tipo === "terne";
+  const riga = (ti, n, tit, desc, ids) => { const c = conta(ids); return `<div class="passo"><div><b>${n}. ${tit}</b> <span class="cnt">${c.saputo}/${ids.length} saputi</span><div class="lv">${desc}</div>${bar(c, ids.length)}</div><button id="p${ti}-${n}"${c.saputo === ids.length ? ' class="ghost"' : ""}>${c.saputo === ids.length ? "Ripassa" : "Vai"}</button></div>`; };
+  return `<div class="lv" style="margin:14px 0 4px">Le parole sono divise per tema. In ogni tema: <b>1</b> riconosci, <b>2</b> con l'iniziale, <b>3</b> da solo. Passa al successivo quando il precedente è quasi tutto saputo; ogni passaggio ti ripropone solo quello che non sai ancora.</div>`
+    + PASSI[s.id].map((t, ti) => { const c = conta(t.k3); return `<div class="card"><div class="row" style="justify-content:space-between"><h3 style="margin:0">${esc(t.nome)}</h3><span class="cnt">${c.saputo}/${t.k3.length} sai da solo</span></div>`
+      + (T ? "" : `<div class="lv" style="margin-top:4px">${t.k1.map(k => esc(IDX[k].e.a)).join(" · ")}</div>`)
+      + ((a => a ? `<audio controls preload="none" src="${a.file}"></audio><div class="lv">Lezione a voce, ${String(a.min).replace(".", ",")} minuti: spiega le parole con i trucchi, poi ti interroga.</div>` : "")(AU.find(a => a.tema === t.nome)))
+      + `<div class="row" style="margin-top:8px"><button class="ghost" data-studia="${ti}">Studia le schede con i trucchi</button></div><div id="gr${ti}"></div>`
+      + riga(ti, 1, "Riconosci", "Leggi l'italiano e scegli la parola inglese fra quattro.", t.k1)
+      + riga(ti, 2, "Con l'iniziale", T ? "Reato, criminale e verbo: hai la prima lettera e un trattino per lettera." : "Hai la prima lettera e un trattino per lettera.", t.k2)
+      + (t.k3.length ? riga(ti, 3, "Da solo", T ? "Reato, criminale e verbo senza aiuti, come all'esame." : "Le frasi del gap fill con queste parole, come all'esame.", t.k3) : "")
+      + `<div id="slot${ti}"></div></div>`; }).join("");
+}
+function passiBind(s) {
+  PASSI[s.id].forEach((t, ti) => [t.k1, t.k2, t.k3].forEach((ids, n) => { const b = $(`#p${ti}-${n + 1}`); if (b) b.onclick = () => esercitaQui(ids, ti); }));
+  document.querySelectorAll("[data-studia]").forEach(b => b.onclick = () => {
+    const ti = +b.dataset.studia, box = $("#gr" + ti);
+    if (box.innerHTML) { box.innerHTML = ""; return; }
+    const sch = s.tipo === "terne"
+      ? s.gruppi[ti][1].map(r => `<div class="cc"><img src="img/${esc(r[4])}.jpg" alt="" loading="lazy"><div><b>${esc(r[0])}</b><br>${esc(r[1].split("|").join(" / "))} · to ${esc(r[2].split("|").join(" / to "))}<br><span style="color:var(--mute)">${esc(r[3])}</span>${trucco(r[0])}</div></div>`)
+      : s.parole.filter(p => p[3] === PASSI[s.id][ti].nome).map(p => `<div class="cc" style="grid-template-columns:1fr"><div><b>${esc(p[0].split("|").join(" / "))}</b><br><span style="color:var(--mute)">${esc(p[1])}</span>${trucco(p[0].split("|")[0])}</div></div>`);
+    box.innerHTML = `<div class="cards" style="margin-top:12px">${sch.join("")}</div>`;
+  });
+
+}
+
+/* ── reati ── */
+function terneHome(s, h) {
+  h += passiCard(s) + `<div id="sess"></div><div class="panel" style="margin-top:14px">${teoria(s)}</div>`;
+  $("#app").innerHTML = h;
+  passiBind(s);
+}
+function esercitaQui(ids, ti) {
+  const slot = ti !== undefined && $("#slot" + ti); if (slot) slot.appendChild($("#sess"));
+  let coda = ids.filter(i => stato(i) !== "saputo"); if (!coda.length) coda = ids.slice();
+  sess = { nome: "reati", coda: shuffle(coda), fatti: 0, giusti: 0, tot: coda.length };
+  domanda(); $("#sess").scrollIntoView({ block: "start" });
+}
+
+/* ── ripasso dei punti deboli ── */
+function deboli() {
+  const ids = Object.keys(S.items).filter(k => IDX[k] && stato(k) === "rivedere");
+  $("#app").innerHTML = `<p><a href="#">← Tutte le tappe</a></p><h2>Ripasso dei punti deboli</h2><p class="cnt">${ids.length} esercizi che hai sbagliato e non hai ancora rifatto giusti, mescolati da tutte le tappe.</p><div id="sess"></div>`;
+  sess = { nome: "deboli", coda: shuffle(ids), fatti: 0, giusti: 0, tot: ids.length };
+  domanda();
+}
+
+/* ── simulazioni ── */
+let timerI = null;
+function simHome(s) {
+  let h = `<p><a href="#">← Tutte le tappe</a></p><h2>${esc(s.titolo)}</h2><div class="panel">${s.teoria}</div>`;
+  const prove = s.prove.concat([{ id: "nuova", nome: "Prova nuova mescolata" }]);
+  prove.forEach(pr => {
+    const fatte = S.sims.filter(x => x.id === pr.id);
+    const best = fatte.length ? Math.max(...fatte.map(x => Math.round(30 * x.p / x.n))) : null;
+    h += `<div class="step" style="cursor:default"><div><b>${esc(pr.nome)}</b><div class="n">${fatte.length ? `fatta ${fatte.length} volte · migliore ${best}/30` : pr.id === "nuova" ? "16 trasformazioni, 10 gap fill, 10 word formation scelte a caso dal percorso" : "non ancora fatta"}</div></div><div><button data-p="${pr.id}">Inizia</button></div></div>`;
+  });
+  $("#app").innerHTML = h;
+  document.querySelectorAll("[data-p]").forEach(b => b.onclick = () => prova(b.dataset.p));
+}
+function nuovaProva() {
+  const pool = t => Object.values(IDX).filter(x => x.t === t && !x.e.id.startsWith("s:"));
+  const trs = k => shuffle(P.find(s => s.id === k).esercizi.map(e => e.id)).slice(0, 4);
+  const gaps = shuffle(pool("gap")).slice(0, 10).map(x => x.e);
+  const lista = shuffle(gaps.map(e => e.a).concat(shuffle(P.find(s => s.id === "processo").banca.filter(b => !gaps.some(g => g.a === b))).slice(0, 5))).join(" – ");
+  return { id: "nuova", nome: "Prova nuova mescolata", passivo: trs("passivo"), condizionali: trs("condizionali"), modali: trs("modali"), reported: trs("reported"), lista, gapIds: gaps.map(e => e.id), wfIds: shuffle(pool("wf")).slice(0, 10).map(x => x.e.id) };
+}
+function prova(pid) {
+  const pr = pid === "nuova" ? nuovaProva() : SIM.prove.find(p => p.id === pid);
+  const Q = [];
+  for (const [sez, nome, cons] of SEZ) pr[sez].forEach((_, i) => Q.push({ sez: nome, cons, x: IDX[simItem(pr, sez, i).id] }));
+  const gi = pr.gapIds || pr.gap.map((_, i) => "s:" + pr.id + ":g:" + i);
+  const wi = pr.wfIds || pr.wf.map((_, i) => "s:" + pr.id + ":w:" + i);
+  gi.forEach(id => Q.push({ sez: "Gap filling", x: IDX[id] }));
+  wi.forEach(id => Q.push({ sez: "Word formation", x: IDX[id] }));
+  let h = `<div class="timer"><a href="#sim">← Simulazioni</a><b id="tm">60:00</b><button id="corr">Correggi</button></div><h2>${esc(pr.nome)}</h2>`;
+  let sez = "";
+  Q.forEach((q, n) => {
+    if (q.sez !== sez) { sez = q.sez; h += `<h3 style="margin-top:22px">${esc(sez)}</h3>`; if (sez === "Gap filling") h += `<p class="panel">${esc(pr.lista)}</p>`; }
+    const e = q.x.e;
+    if (q.x.t === "tr") h += `<div class="simq"><div class="p">${n + 1}. ${esc(e.q)}</div><textarea id="q${n}" spellcheck="false" autocomplete="off"></textarea><div class="res" id="r${n}"></div></div>`;
+    else { const [a, b] = e.q.split("___"); h += `<div class="simq"><div class="p">${n + 1}. ${esc(a)}<input type="text" class="inl" id="q${n}" spellcheck="false" autocomplete="off" autocapitalize="off">${esc(b || "")}${q.x.t === "wf" ? ` <b>(${esc(e.base)})</b>` : ""}</div><div class="res" id="r${n}"></div></div>`; }
+  });
+  h += `<div class="row" style="margin-top:18px"><button id="corr2">Correggi</button></div><div id="tot"></div>`;
+  $("#app").innerHTML = h; window.scrollTo(0, 0);
+  const t0 = Date.now(); clearInterval(timerI);
+  timerI = setInterval(() => { const r = 3600 - Math.floor((Date.now() - t0) / 1000); const el = $("#tm"); if (!el) return clearInterval(timerI); el.textContent = r >= 0 ? `${Math.floor(r / 60)}:${String(r % 60).padStart(2, "0")}` : "tempo scaduto"; if (r < 0) el.style.color = "var(--ko)"; }, 1000);
+  const corr = () => {
+    clearInterval(timerI); let p = 0;
+    Q.forEach((q, n) => {
+      const f = $("#q" + n), u = f.value.trim(), e = q.x.e; f.disabled = true;
+      const ok = !!u && match(u, e.a); if (ok) p++;
+      const prev = record(e.id, ok);
+      const r = $("#r" + n);
+      r.innerHTML = `<span class="${ok ? "okt" : "kot"}">${ok ? "Giusta" : "Sbagliata"}</span> · <span class="model">${esc(show(e.a))}</span>${!ok && u && q.x.t === "tr" ? ` <button class="ghost" data-era="${n}" style="min-height:36px;padding:4px 10px;font-size:14px">Era giusta</button> <button class="ghost" data-ai="${n}" style="min-height:36px;padding:4px 10px;font-size:14px">Chiedi a Claude</button><div class="ai" id="ai${n}"></div>` : ""}`;
+      q.prev = prev; q.ok = ok; q.u = u;
+    });
+    const rec = { id: pr.id, d: new Date().toISOString().slice(0, 16), p, n: Q.length }; S.sims.push(rec); save();
+    const tot = () => { $("#tot").innerHTML = `<div class="card"><h3>${rec.p} giuste su ${rec.n} · ${Math.round(30 * rec.p / rec.n)}/30</h3><p>Gli errori sono finiti nel ripasso dei punti deboli.</p><div class="row"><a class="btn" href="#deboli" style="text-decoration:none">Ripassa gli errori</a><a class="btn ghost" href="#sim" style="text-decoration:none;background:transparent;color:var(--teal)">Altre prove</a></div></div>`; head(); };
+    tot();
+    document.querySelectorAll("[data-era]").forEach(b => b.onclick = () => { const q = Q[+b.dataset.era]; undo(q.x.e.id, q.prev); record(q.x.e.id, true); rec.p++; save(); b.parentElement.querySelector(".kot").outerHTML = `<span class="okt">Giusta</span>`; b.nextElementSibling?.remove(); b.remove(); tot(); });
+    document.querySelectorAll("[data-ai]").forEach(b => b.onclick = () => { const q = Q[+b.dataset.ai]; b.disabled = true; chiedi({ ...q.x.e, consegna: q.cons }, q.u, $("#ai" + b.dataset.ai)); });
+    ["corr", "corr2"].forEach(i => $("#" + i).disabled = true);
+    $("#tot").scrollIntoView({ block: "start" });
+  };
+  $("#corr").onclick = corr; $("#corr2").onclick = corr;
+}
+
+/* ── percorso ── */
+function route() {
+  clearInterval(timerI);
+  const h = location.hash.slice(1);
+  head();
+  if (h === "deboli") return deboli();
+  const s = P.find(x => x.id === h);
+  if (s) { tappa(s); window.scrollTo(0, 0); return; }
+  home();
+}
+addEventListener("hashchange", route);
+document.addEventListener("click", ev => { const a = ev.target.closest('a[href^="#"]'); if (a && a.getAttribute("href").slice(1) === location.hash.slice(1)) { ev.preventDefault(); route(); window.scrollTo(0, 0); } });
+route();
+}
+</script>
+</body>
+</html>
