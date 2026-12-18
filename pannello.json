@@ -1,11 +1,7 @@
 {
- "aggiornato": "17/12/2026 16:33",
+ "aggiornato": "18/12/2026 04:35",
  "routine": "turno occupato",
  "esami": [
-  {
-   "data": "2026-12-17",
-   "materia": "Inglese"
-  },
   {
    "data": "2027-01-18",
    "materia": "Diritto commerciale"
@@ -18,18 +14,13 @@
  "da_guardare": [
   {
    "classe": "err",
-   "titolo": "Inglese: esame giovedì 17 dic",
-   "sotto": "tra 0 giorni"
-  },
-  {
-   "classe": "err",
    "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 8 ore"
+   "sotto": "Nessun giro da 20 ore"
   },
   {
    "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Ultimo giro finito con errore (codice 1)"
+   "sotto": "Nessun giro da 15 ore"
   },
   {
    "classe": "err",
@@ -44,7 +35,7 @@
   {
    "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 8 ore"
+   "sotto": "Nessun giro da 20 ore"
   },
   {
    "classe": "warn",
@@ -99,7 +90,7 @@
    "ultima": "2026-11-09",
    "da_lavorare": 0,
    "moodle": 0,
-   "esame": "2026-12-17",
+   "esame": null,
    "pdf_pagine": 34,
    "norme": null,
    "quiz": null,
@@ -163,8 +154,8 @@
     },
     {
      "data": "2026-12-17",
-     "lezione": "prevista",
-     "revisione": true
+     "lezione": null,
+     "revisione": false
     },
     {
      "data": "2026-12-18",
@@ -172,7 +163,7 @@
      "revisione": false
     }
    ],
-   "revisione": "oggi, se c'è lezione"
+   "revisione": "nessuna lezione dal 3 dic"
   },
   {
    "nome": "Fondamenti dell'argomentazione normativa",
@@ -247,16 +238,16 @@
     },
     {
      "data": "2026-12-17",
-     "lezione": "prevista",
+     "lezione": null,
      "revisione": false
     },
     {
      "data": "2026-12-18",
-     "lezione": "prevista",
-     "revisione": true
+     "lezione": null,
+     "revisione": false
     }
    ],
-   "revisione": "venerdì 18 dic, se c'è lezione"
+   "revisione": "nessuna lezione dal 3 dic"
   },
   {
    "nome": "Diritto commerciale",
