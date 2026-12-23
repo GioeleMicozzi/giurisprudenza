@@ -1,5 +1,5 @@
 {
- "aggiornato": "23/12/2026 08:21",
+ "aggiornato": "23/12/2026 08:42",
  "routine": "turno occupato",
  "esami": [
   {
@@ -20,7 +20,7 @@
   {
    "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 7 ore"
+   "sotto": "Ultimo giro finito con errore (codice 1)"
   },
   {
    "classe": "err",
@@ -30,7 +30,7 @@
   {
    "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 7 ore"
+   "sotto": "Nessun giro da 8 ore"
   },
   {
    "classe": "warn",
