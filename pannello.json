@@ -1,5 +1,5 @@
 {
- "aggiornato": "23/12/2026 20:33",
+ "aggiornato": "23/12/2026 21:03",
  "routine": "turno occupato",
  "esami": [
   {
@@ -26,16 +26,6 @@
    "classe": "err",
    "titolo": "Trascrizioni con AI Studio",
    "sotto": "Non è caricato"
-  },
-  {
-   "classe": "err",
-   "titolo": "Accesso a NotebookLM",
-   "sotto": "Ultimo giro finito con errore (codice 2)"
-  },
-  {
-   "classe": "err",
-   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 4 ore"
   },
   {
    "classe": "warn",
