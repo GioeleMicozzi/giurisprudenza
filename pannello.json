@@ -1,5 +1,5 @@
 {
- "aggiornato": "23/12/2026 02:47",
+ "aggiornato": "23/12/2026 08:01",
  "routine": "turno occupato",
  "esami": [
   {
@@ -14,8 +14,13 @@
  "da_guardare": [
   {
    "classe": "err",
+   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
+   "sotto": "Nessun giro da 6 ore"
+  },
+  {
+   "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Ultimo giro finito con errore (codice 1)"
+   "sotto": "Nessun giro da 7 ore"
   },
   {
    "classe": "err",
@@ -26,6 +31,11 @@
    "classe": "err",
    "titolo": "Accesso a NotebookLM",
    "sotto": "Ultimo giro finito con errore (codice 2)"
+  },
+  {
+   "classe": "err",
+   "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
+   "sotto": "Nessun giro da 7 ore"
   },
   {
    "classe": "warn",
@@ -39,7 +49,7 @@
   },
   {
    "classe": "warn",
-   "titolo": "Sistemi giuridici comparati: 8 norme da guardare",
+   "titolo": "Sistemi giuridici comparati: 10 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
   },
   {
@@ -206,7 +216,7 @@
    "esame": "2027-01-19",
    "pdf_pagine": null,
    "norme": [
-    26,
+    24,
     35
    ],
    "quiz": 13,
