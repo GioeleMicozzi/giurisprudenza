@@ -1,5 +1,5 @@
 {
- "aggiornato": "24/12/2026 07:44",
+ "aggiornato": "24/12/2026 08:30",
  "routine": "turno occupato",
  "esami": [
   {
@@ -14,13 +14,8 @@
  "da_guardare": [
   {
    "classe": "err",
-   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 15 ore"
-  },
-  {
-   "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 11 ore"
+   "sotto": "Ultimo giro finito con errore (codice 1)"
   },
   {
    "classe": "err",
