@@ -1,5 +1,5 @@
 {
- "aggiornato": "25/12/2026 10:25",
+ "aggiornato": "25/12/2026 10:45",
  "routine": "turno occupato",
  "esami": [
   {
@@ -15,22 +15,17 @@
   {
    "classe": "err",
    "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 8 ore"
+   "sotto": "Nessun giro da 9 ore"
   },
   {
    "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 8 ore"
+   "sotto": "Nessun giro da 9 ore"
   },
   {
    "classe": "err",
    "titolo": "Trascrizioni con AI Studio",
    "sotto": "Non è caricato"
-  },
-  {
-   "classe": "err",
-   "titolo": "Accesso a NotebookLM",
-   "sotto": "Ultimo giro finito con errore (codice 2)"
   },
   {
    "classe": "warn",
