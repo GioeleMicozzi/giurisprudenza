@@ -1,5 +1,5 @@
 {
- "aggiornato": "25/12/2026 00:26",
+ "aggiornato": "25/12/2026 01:16",
  "routine": "turno occupato",
  "esami": [
   {
@@ -24,7 +24,7 @@
   },
   {
    "classe": "warn",
-   "titolo": "Diritto del lavoro: 7 norme da guardare",
+   "titolo": "Diritto del lavoro: 6 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
   },
   {
@@ -117,7 +117,7 @@
    "esame": null,
    "pdf_pagine": null,
    "norme": [
-    107,
+    108,
     162
    ],
    "quiz": null,
