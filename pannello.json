@@ -1,5 +1,5 @@
 {
- "aggiornato": "28/12/2026 12:29",
+ "aggiornato": "28/12/2026 12:39",
  "routine": "turno occupato",
  "esami": [
   {
@@ -30,7 +30,7 @@
   {
    "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 28 ore"
+   "sotto": "Nessun giro da 29 ore"
   },
   {
    "classe": "warn",
