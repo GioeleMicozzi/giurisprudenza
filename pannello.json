@@ -1,5 +1,5 @@
 {
- "aggiornato": "28/12/2026 01:37",
+ "aggiornato": "28/12/2026 11:59",
  "routine": "turno occupato",
  "esami": [
   {
@@ -14,8 +14,13 @@
  "da_guardare": [
   {
    "classe": "err",
+   "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
+   "sotto": "Nessun giro da 22 ore"
+  },
+  {
+   "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 23 ore"
+   "sotto": "Nessun giro da 34 ore"
   },
   {
    "classe": "err",
@@ -30,7 +35,7 @@
   {
    "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 18 ore"
+   "sotto": "Nessun giro da 28 ore"
   },
   {
    "classe": "warn",
@@ -44,7 +49,7 @@
   },
   {
    "classe": "warn",
-   "titolo": "Sistemi giuridici comparati: 10 norme da guardare",
+   "titolo": "Sistemi giuridici comparati: 8 norme da guardare",
    "sotto": "il controllo su Normattiva ha trovato qualcosa da sistemare alla revisione"
   },
   {
@@ -211,7 +216,7 @@
    "esame": "2027-01-19",
    "pdf_pagine": null,
    "norme": [
-    24,
+    26,
     35
    ],
    "quiz": 13,
