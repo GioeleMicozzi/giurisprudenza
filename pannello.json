@@ -1,5 +1,5 @@
 {
- "aggiornato": "30/12/2026 16:03",
+ "aggiornato": "31/12/2026 09:10",
  "routine": "turno occupato",
  "esami": [
   {
@@ -15,12 +15,12 @@
   {
    "classe": "err",
    "titolo": "Giro orario: slide e video per tema, pulizia lezioni, controllo norme",
-   "sotto": "Nessun giro da 43 ore"
+   "sotto": "Nessun giro da 60 ore"
   },
   {
    "classe": "err",
    "titolo": "PDF dei cumulativi",
-   "sotto": "Nessun giro da 22 ore"
+   "sotto": "Nessun giro da 39 ore"
   },
   {
    "classe": "err",
@@ -30,7 +30,7 @@
   {
    "classe": "err",
    "titolo": "Domande per lo Studio dei temi nuovi (aperte, scelte multiple, d'esame)",
-   "sotto": "Nessun giro da 51 ore"
+   "sotto": "Nessun giro da 68 ore"
   },
   {
    "classe": "warn",
